@@ -1,3 +1,3 @@
 # Stanovy Strany zelených
 
-# STANOVY STRANY ZELENÝCH Přijato sjezdem ve Zlenicích 2.-3. 3. 2002; Ministerstvem vnitra registrováno 14. 5. 2002.
+# Stanovy Strany zelených Přijato sjezdem v Táboře 27. 9. 2003; Ministerstvem vnitra registrováno 19. 11. 2003.
