@@ -1,0 +1,48 @@
+# Mapa paragrafů Jednacího řádu napříč verzemi.
+# Sloupec = číslovací epocha, hodnota = číslo § v té epoše (— = paragraf v té epoše neexistuje).
+#   e1 2010-01-09
+#   e2 2012-11-23 .. 2019-12-07   (§ 17 se v 2019 jen přejmenoval, čísla stejná)
+#   e4 2020-05-16 .. 2020-11-21
+#   e5 2021-01-30 .. 2021-02-13
+#   e6 2021-12-21 .. 2022-01-28
+#   e7 2022-11-27 .. 2023-11-26
+# slug je kanonický (podle nejnovější verze, kde paragraf existuje) a v názvu
+# souboru se nemění, i když se změní číslo nebo název paragrafu.
+#
+# slug	e1	e2	e4	e5	e6	e7
+slug	e1	e2	e4	e5	e6	e7
+uvodni-ustanoveni	1	1	1	1	1	1
+vyklad-nekterych-pojmu	2	2	2	2	2	2
+priprava-jednani	3	3	3	3	3	3
+ucastnici-jednani	4	4	4	4	4	4
+zasady-prubeh-jednani	5	5	5	5	5	5
+pracovni-organy	6	6	6	6	6	6
+rozprava	7	7	7	7	7	7
+hlasovani-navrhy	8	8	8	8	8	8
+vetsinove-hlasovani	—	—	—	—	—	8a
+alternativni-hlasovani-obecne	—	—	—	—	—	8b
+kvadraticke-hlasovani	—	—	—	—	—	8c
+verejne-hlasovani-tajne-volby	9	9	—	—	—	—
+jednani-pevnym-rozvrhem	—	—	—	—	9	9
+jednani-online	—	—	9	9	10	10
+hlasovani-per-rollam	—	—	10	10	11	11
+preruseni-presunuti-zruseni-jednani	—	—	11	11	12	12
+zapis	10	10	12	12	13	13
+zvlastni-ustanoveni-schuzi-zo	11	11	13	—	—	—
+zvlastni-ustanoveni-konference	12	12	14	13	14	14
+zvlastni-ustanoveni-sjezd	13	13	15	14	15	15
+zvlastni-ustanoveni-republikovou-radu	—	—	16	15	16	16
+zvlastni-ustanoveni-predsednictvo	—	—	17	16	—	—
+delegati-nahradnici	14	14	18	17	17	17
+prubeh-konference-sjezdu	15	15	—	—	—	—
+ustanoveni-doplnujici	16	16	19	18	—	—
+podavani-kandidatur-zpusob-prubeh-voleb	17	17	20	19	18	18
+hlasovaci-listky	18	18	21	20	19	19
+hlas-hlasovani-pri-volbach	19	19	22	21	20	20
+vetsinova-jednomandatova-volba	20	20	23	22	21	21
+vetsinova-vicemandatova-volba	21	21	24	23	22	22
+volba-jednim-prenosnym-hlasem	—	22	25	24	23	23
+alternativni-hlasovani	—	—	—	—	24	24
+volby-pomoci-systemu-belenios	—	—	—	—	25	25
+vysledky-voleb	22	23	26	25	26	26
+archivace-prepocitavani	23	24	27	26	27	27
