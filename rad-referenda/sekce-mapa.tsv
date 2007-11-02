@@ -1,0 +1,12 @@
+# Mapa paragrafů/článků napříč verzemi (— = v té epoše neexistuje).
+#   e0 2007-11-03 (řád zrušený 2008-02-24); e1 2023-02-12
+slug	e0	e1
+predmet-hlasovani	—	1
+vyhlaseni-hlasovani	—	2
+zpusob-hlasovani	—	3
+priprava-na-hlasovani	—	4
+hlasovani	—	5
+vysledky-hlasovani	—	6
+iniciace-a-zjistovaci-rizeni	1	—
+presne-zneni-otazky	2	—
+vyhlaseni-a-prubeh-referenda	3	—
