@@ -1,5 +1,5 @@
 # Jednací řád Republikové rady Strany zelených
-schválený RR SZ 15.1.2006 (s vypořádáním pozměňovacích návrhů - čistopis)
+Tento jednací řád schválila Republiková rada dne 15. ledna 2006 a upravila na jednání dne 2. prosince 2007.
 ## § 1 – Úvodní ustanovení a působnost
 (1) \
 Tento jednací řád upravuje přípravu, svolávání, průběh jednání, usnášení a kontrolu plnění usnesení Republikové rady Strany zelených (dále jen "RR"). \
@@ -12,17 +12,17 @@ Ustanovení týkající se předsedy, místopředsedy a členů platí obdobně 
 ## § 2 – Svolávání jednání
 (1) \
 Jednání RR se koná nejméně jednou za 6 měsíců. \
-Mimořádné jednání se koná tehdy, jestliže o to požádá předsednictvo SZ (PSZ) nebo nejméně 2/5 členů RR. \
+Mimořádné jednání se koná tehdy, jestliže o to požádá Předsednictvo SZ (PSZ) nebo nejméně 2/5 členů RR nebo o tom jednomyslně rozhodnou předseda a místopředsedové RR. \
 Lhůta pro svolání ve smyslu jednacího řádu SZ mimořádného jednání činí 30 dnů. \
-Zároveň RR na svém jednání stanoví termín a pravděpodobné místo nejméně následující schůze RR. \
+RR na svém jednání stanoví termín a pravděpodobné místo nejméně následující schůze RR. \
 (2) \
 Pravidelné i mimořádné jednání svolává předseda RR nebo jím pověřený člen RR. \
 Pozvánky s návrhem programu jednání jsou všem členům RR zasílány elektronickou poštou; těm členům, kteří o to požádají, jsou pozvánky zasílány v papírové podobě. \
-Pozvánky musí být odeslány minimálně 21 dnů před konáním schůze RR, v případě mimořádného jednání lze tuto lhůtu zkrátit na 10 dnů. \
+Pozvánky musí být odeslány minimálně 21 dnů před konáním schůze RR, v případě mimořádného jednání lze tuto lhůtu zkrátit na 5 dnů. \
 Informace o připravovaném jednání RR je zároveň zveřejněna na webových stránkách SZ.
 ## § 3 – Příprava jednání
 (1) \
-Přípravu jednání RR organizují předseda a místopředsedové RR. \
+Přípravu jednání RR organizují předseda a místopředsedové RR ve spolupráci s PSZ. \
 Předseda RR stanoví: \
 a) dobu a místo jednání, \
 b) návrh programu jednání, \
@@ -37,8 +37,9 @@ Konkrétní způsob, jak rozesílat materiály pro jednání RR, určují aktual
 (5) \
 Materiály pro jednání obvykle obsahují: \
 a) název materiálu, \
-b) obsah materiálu, \
-c) návrh usnesení a důvodovou zprávu. \
+b) jména předkladatelů, \
+c) obsah materiálu, \
+d) návrh usnesení a důvodovou zprávu. \
 (6) \
 Důvodová zpráva obsahuje zejména: \
 a) zhodnocení dosavadního stavu, \
@@ -86,8 +87,9 @@ Předseda RR řídí jednání v souladu s jednacím řádem SZ tak, aby mělo p
 (1) \
 Z jednání RR se pořizuje písemný zápis, který obsahuje zejména usnesení a výsledky hlasování či voleb. \
 (2) \
-Písemná forma zápisu se vyhotovuje do 10 dnů po skončení jednání, zápis ověřují předseda a místopředsedové strany. \
+Písemná forma zápisu se vyhotovuje do 7 dnů po skončení jednání, zápis ověřují předseda a místopředsedové RR. \
 Za vyhotovení písemné formy zápisu odpovídá předseda RR. \
-Zápis je rozeslán všem členům RR, Ústřední revizní komisi SZ a dále předsedům krajských a základních organizací nejpozději do 15 dnů po skončení jednání. \
+Zápis je rozeslán všem členům RR, Ústřední revizní komisi SZ a dále předsedům krajských a základních organizací a v souladu s ustanovením 5.4a) Směrnice k používání rozesílače hlavni-list@zeleni.cz na tento rozesílač nejpozději do 7 dnů po skončení jednání. \
 Zápis je zveřejněn na webových stránkách SZ. \
-Kopie zápisu se rovněž zasílá k archivaci hlavní kanceláři strany.
+Kopie zápisu se rovněž zasílá k archivaci hlavní kanceláři strany. \
+Tento jednací řád schválila Republiková rada dne 15. ledna 2006 a upravila na jednání dne 2. prosince 2007.
