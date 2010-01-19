@@ -1,2 +1,2 @@
 # Stanovy Strany zelených
-# Stanovy Strany zelených Přijato sjezdem v Táboře 27. 9. 2003; Ministerstvem vnitra registrováno 19. 11. 2003.
+# Stanovy Strany zelených Přijato sjezdem v Brně 2009; Ministerstvem vnitra registrováno 19. 1. 2010.
