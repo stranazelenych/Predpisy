@@ -1,76 +1,47 @@
-# Řád primárních voleb SZ pro volby do krajských zastupitelstev
+# Řád primárních voleb pro volby do zastupitelstev krajů (ZK)
 ## § 1
 (1) \
-Volby do zastupitelstev krajů se konají každé čtyři roky. \
-Správní území každého kraje je jedním volebním obvodem, ve kterém se volí dle zásad poměrného volebního systému s omezující pětiprocentní klauzulí. \
-Kandidátní listina pro volby do krajského zastupitelstva obsahuje maximálně o pět míst více, než kolik je křesel v krajském zastupitelstvu příslušného kraje. \
+Primární volby do ZK vyhlásí RKO tak, aby se krajské kolo primárních voleb mohlo uskutečnit nejpozději 90 dnů před konáním krajských voleb. \
+RKO určí místo a datum konání KK a klíč pro volbu delegátek/delegátů KK tak, aby se před ní mohlo uskutečnit nominační kolo v ZO. \
+V případě nečinnosti RKO vyhlásí primární volby PSZ. \
 (2) \
-Ř ád primárních voleb Strany zelených pro volby do krajských zastupitelstev závazně upravuje způsob, jakým jsou připravovány kandidátní listiny Strany zelených v jednotlivých krajích, s výjimkou hl.m. \
-Prahy. \
+Nominační kolo pro volby do ZK se koná na členské schůzi ZO, hlavní kolo na KK. \
+V obou kolech může být nominována kterákoli osoba splňující zákonné předpoklady pro pasivní volební právo ke dni voleb. \
 (3) \
-Primární volby do krajských zastupitelstev vyhlašuje předsednictvo Strany zelených nejdříve 12 měsíců a nejpozději 9 měsíců před předpokládaným termínem konání řádných voleb do krajských zastupitelstev. \
-Nevyhlásí-li předsednictvo Strany zelených primární volby v uvedené lhůtě, vyhlásí je republiková rada.
+Každá kandidující osoba podepíše nejpozději před vyjádřením svého souhlasu s volbou v den konání primárních voleb Etický kodex zastupitelky/zastupitele (EKZ) a prohlášení (souhlas s kandidaturou). \
+Později doplněné kandidující osoby podepíší EKZ nejpozději v den podpisu prohlášení.
 ## § 2
 (1) \
-Základní kolo primárních voleb do krajských zastupitelstev probíhá na členských schůzích základních organizací. \
-Může proběhnout po částech, na více než jedné schůzi základní organizace. \
+První sedmina míst na kandidátce zaokrouhlená nahoru je na KK obsazena volbou do jednomandátového orgánu dle Jednacího a volebního řádu SZ. \
+Obsazení těchto míst nemůže být delegováno na RKO. \
+Osoba na prvním místě kandidátky (lídryně/lídr) zároveň kandiduje na hejtmanku/hejtmana. \
 (2) \
-Základní kolo primárních voleb se uskuteční v období po vyhlášení primárních voleb a před uskutečněním hlavního kola primárních voleb (viz § 4, odst. 1) v příslušném kraji. \
+Zbylá místa na kandidátce jsou obsazena volbou do vícemandátového orgánu SZ. \
+Obsazení nezvolených míst může KK delegovat na RKO. \
+V případě, že není na kandidátku do ZK dostatek kandidujících osob, může neobsazená místa doplnit volební zmocněnkyně/zmocněnec ve lhůtě dané zákonem. \
 (3) \
-Kandidáty v základním kole může nominovat kterýkoli člen příslušné základní organizace. \
+Nominační kolo pro volby do ZK se uskuteční na schůzi ZO podle jednacího a volebního řádu SZ jako volba do vícemandátového orgánu, kde má každá hlasující osoba tolik hlasů, kolik je kandidujících osob, nejvýše však, kolik je přidělováno mandátů do ZK. \
+Nominována do krajského kola je každá kandidující osoba, která získá nadpoloviční počet hlasů přítomných. \
+Předsedkyně/předseda ZO neprodleně ohlásí výsledky nominačního kola předsedkyni/předsedovi KO nebo pověřené osobě. \
+Zpráva obsahuje abecední jmenný seznam nominovaných kandidujících osob. \
+ZO mohou nominovat i lídryni/lídra krajské kandidátky v oddělené jednomandátové volbě. \
 (4) \
-Kandidát podepíše nejpozději před zahájením hlasování Etický kodex zastupitele a souhlas s kandidaturou za Stranu zelených. \
+Volební zmocněnkyni/zmocněnce zvolí KK. \
+Jmenuje jej statutární zástupkyně/zástupce strany nebo jím pověřená osoba. \
+Ve výjimečných případech nemusí k volbě KK statutární zástupkyně/zástupce přihlížet. \
 (5) \
-V základním kole může být v každé základní organizaci zvoleno maximálně tolik kandidátů a náhradníků, kolik povoluje příslušný zákon. \
-Vlastní volba probíhá dle Jednacího a volebního řádu Strany zelených jako volba do vícemandátového orgánu (§ 21) s tím, že maximální počet mandátů nemusí být naplněn. \
+Pokud KK ani RKO nesestaví kandidátku v přiměřené lhůtě k datu podání kandidátek, může tak učinit statutární zástupkyně/zástupce strany pověřený PSZ ve spolupráci s volební zmocněnkyní/zmocněncem. \
 (6) \
-Jména zvolených kandidátů oznámí předseda základní organizace předsedovi krajské organizace do 7 dnů po uskutečnění volby.
+V závažných a odůvodněných případech schvaluje úpravy kandidátek do krajských voleb RR (článek 17, odst. 3, písm. d, bod v).
 ## § 3
-V obcích, kde jsou ustaveny městské organizace Strany zelených, může ještě před hlavním kolem primárních voleb proběhnout městské kolo. \
-Městské kolo primárních voleb se přiměřeným způsobem řídí ustanoveními § 2.
-## § 4
 (1) \
-Hlavní kolo primárních voleb do krajských zastupitelstev probíhá na krajské konferenci. \
-Hlavní kolo může proběhnout i na více než jednom zasedání krajské konference. \
+Primárních voleb se účastní s hlasem poradním i osoby bez členství ve SZ nebo členky/členové jiných stran kandidující za SZ. \
 (2) \
-Volba lídra by měla proběhnout nejpozději 7 měsíců před předpokládaným dnem konání voleb. \
-Volba první pětiny kandidátů by měla proběhnout nejpozději 5 měsíců před předpokládaným dnem konání voleb. \
-Volba všech kandidátů musí proběhnout nejpozději 75 dnů před dnem voleb. \
+Volební koalici, či smlouvu o společném postupu v krajských volbách, schvaluje KK nejlépe před volbou osob kandidujících v krajském kole. \
+Pokud časový průběh jednání neumožňuje schválit koalici, či smlouvu, před volbou kandidujících osob, pověří KK RKO dalším jednáním a primární volby kandidujících osob proběhnou, aniž by bylo o koalici rozhodnuto. \
+KK se po projednání řádného programu přeruší a sejde se znovu tak, aby mohla projednat a schválit předvolební koalici (či smlouvu o společném postupu v krajských volbách) a koaliční smlouvu. \
 (3) \
-Kandidáty v hlavním kole primárních voleb může nominovat kterýkoli delegát krajské konference na základě výsledků základního kola primárních voleb nebo jednání rady krajské organizace. \
-(4) \
-Kandidát podepíše nejpozději před zahájením hlasování Etický kodex zastupitele a souhlas s kandidaturou za Stranu zelených, pokud tak již neučinil v základním kole primárních voleb.
-## § 5
-(1) \
-Volba kandidátů na jednotlivá místa v první pětině (zaokrouhleno na celá čísla směrem nahoru) kandidátní listiny probíhá dle Jednacího a volebního řádu Strany zelených jako volba do jednomandátového orgánu. \
-(2) \
-Při volbě na místa v první pětině kandidátní listiny je doporučeno respektovat regionální princip: v každé n-tici míst (n musí být vyšší než počet okresů v daném kraji a menší než dvojnásobek počtu okresů v daném kraji) musí být zastoupen vždy nejméně jeden kandidát z každého okresu. \
-O závazném respektování regionálního principu včetně stanovení velikosti n rozhodne krajská konference hlasováním. \
-(3) \
-Při volbě na místa v první pětině kandidátní listiny je doporučeno respektovat genderový princip: v každé trojici po sobě jdoucích kandidátů musí být vždy alespoň jeden opačného pohlaví. \
-O závazném respektování genderového principu rozhodne krajská konference hlasováním.
-## § 6
-(1) \
-Volba kandidátů na zbývající místa na kandidátní listině probíhá na krajské konferenci dle Jednacího a volebního řádu Strany zelených jako volba do vícemandátového orgánu (§ 21) s tím, že maximální počet míst nemusí být naplněn a pořadí kandidátů je určeno počtem získaných hlasů. \
-Při rovnosti hlasů rozhoduje los. \
-(2) \
-Je-li počet kandidátů zvolených v hlavním kole primárních voleb menší než počet míst na kandidátní listině, může rada krajské organizace nebo volební zmocněnec rozhodnout o doplnění kandidátů na zbývající volná místa listiny.
-## § 7
-(1) \
-Volebního zmocněnce určí svým rozhodnutím krajská konference nejpozději 75 dní před dnem konání voleb. \
-(2) \
-Rada krajské organizace nebo volební zmocněnec upraví pořadí kandidátů na kandidátní listině s ohledem na regionální princip, genderový princip či jiná hlediska hodná zřetele, pokud o nich krajská konference rozhodne. \
-Toto ustanovení se nevztahuje na první pětinu kandidátů, kteří jsou na svá místa voleni dle § 5 volbou do jednomandátového orgánu.
-## § 8
-Jména zvolených kandidátů a další usnesení krajské konference či rady krajské organizace o podobě kandidátní listiny oznámí předseda krajské organizace předsednictvu Strany zelených a předsedovi republikové rady do 7 dnů od uskutečnění volby či přijetí usnesení. \
-V případě úprav kandidátní listiny dle § 7, odst. 2 oznámí obsah těchto úprav předseda krajské organizace nebo volební zmocněnec předsednictvu Strany zelených a předsedovi republikové rady do 7 dnů od rozhodnutí o jejich provedení.
-## § 9
-V případě uzavření dohody o předvolební koalici na úrovni kraje, probíhají primární volby pouze na místa kandidátní listiny vyhrazená pro Stranu zelených a řídí se přiměřeně tímto řádem.
-## § 10
-(1) \
-Rozhodnutí o uzavření dohody o volební koalici schvaluje formou usnesení příslušná krajská konference. \
-Do 7 dnů od přijetí takového usnesení oznámí předseda krajské organizace jeho úplné znění předsednictvu Strany zelených a předsedovi republikové rady. \
-V závažných a odůvodněných případech se může tímto usnesením zabývat republiková rada, která může rozhodnout o jeho změně. \
-(2) \
-V závažných a odůvodněných případech může republiková rada schválit úpravu kandidátní listiny do krajských voleb. \
-Tento řád schválila Republiková rada SZ dne 3. listopadu 2007.
+Průběh primárních voleb nebo jejich výsledky se upraví tak, aby v každé po sobě jdoucí trojici kandidujících osob byla alespoň jedna osoba opačného pohlaví, je-li k dispozici. \
+KK může rozhodnout i o striktním střídání osob opačného pohlaví (zipu). \
+Obdobně může RKO na základě zmocnění KK přistoupit k úpravě pořadí kandidujících osob v části kandidátky zvolené vícemandátově, aby zastoupení v této části kandidátky reprezentovalo přiměřeně rovnoměrně jednotlivé okresy. \
+Tento řád schválila Republiková rada SZ dne 25. září 2011.
