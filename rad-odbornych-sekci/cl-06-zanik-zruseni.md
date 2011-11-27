@@ -1,3 +1,4 @@
-## Článek 5 – Zánik a zrušení odborných sekcí
-Každý člen může podat PSZ návrh na zrušení sekce pro její nečinnost, nedostatečnou kvalifikaci jejich členů nebo kvůli přesahu zaměření sekce s již existující sekcí. \
-Odborná sekce je nečinná, pokud se po dobu 6 měsíců nekonala její schůze.
+## Článek 6 – Zánik a zrušení odborné sekce
+Každá členka/člen SZ může podat PSZ návrh na zrušení OS pro její nečinnost, nebo kvůli přesahu zaměření OS s již existující OS. \
+OS je nečinná, pokud se po dobu 12 měsíců nekonala její schůze. \
+OS zaniká usnesením PSZ, které obsahuje zdůvodnění.

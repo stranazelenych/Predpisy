@@ -1,11 +1,11 @@
 ## Článek 1 – Cíle odborných sekcí
 (1) \
-Odborné sekce Strany zelených vytvářejí expertní zázemí strany. \
+Odborné sekce (dále jako OS) Strany zelených (dále jako SZ) vytvářejí expertní zázemí strany. \
 (2) \
-Odborné sekce soustřeďují odborníky a laiky, kteří se zabývají problematiku, jíž se odborná sekce věnuje. \
+OS soustřeďují odbornou a laickou veřejnost, která se zabývá problematikou, jíž se OS věnuje. \
 (3) \
-Cílem odborných sekcí je identifikovat vlastní politická témata, analyzovat je a připravit pro ně politická stanoviska včetně argumentace. \
+Náplní činnosti OS je identifikovat vlastní politická témata, analyzovat je a připravit politická stanoviska a koncepční materiály včetně argumentace pro stranické orgány a i pro prezentaci mimo SZ. \
 (4) \
-Odborné sekce sledují aktuální politické dění v oblastech, kterými se zabývají a reagují na ně. \
+OS pracují na vnitrostranické osvětě v oblasti své působnosti. \
 (5) \
-Odborné sekce plní další úkoly vyplývající ze čl. 24, odst. 2 Stanov.
+OS plní další úkoly vyplývající z čl. 24, odst. 2 Stanov SZ.

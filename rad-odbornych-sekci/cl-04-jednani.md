@@ -1,43 +1,38 @@
-## Článek 4 – Jednání odborných sekcí
+## Článek 4 – Jednání odborné sekce
 (1) \
-Jednání OS řídí její vedoucí nebo jeho zástupce. \
-V období zakládání OS ji řídí ustavující vedoucí, případně ustavující místopředseda. \
+Jednání OS řídí její vedoucí nebo jeho zástupkyně/zástupce. \
 (2) \
-OS zastupuje navenek její vedoucí, který je zároveň jejím mluvčím. \
-Vedoucí, nebo jím pověřený člen OS, prezentuje stanoviska OS na veřejnosti, např. formou tiskových zpráv. \
-Vedoucí OS vydává tiskové zprávy v součinnosti s členem PSZ pro odborné sekce, popř. s místpř. pro styk s veřejností. \
-Vedoucí OS vypracuje a předloží sekci metodiku její práce. \
+OS zastupuje navenek její vedoucí, jež je zároveň její mluvčí/mluvčím. \
+Vedoucí a jeho zástupkyně/zástupce odpovídají PSZ za činnost OS, koordinují činnost OS a předkládají stanoviska OS stranickým orgánům. \
 (3) \
-Vedoucího OS (musí být členem SZ) a jeho zástupce volí členové sekce, kteří mají hlasovací právo, a to většinou všech členů odborné sekce s hlasovacím právem. \
-Vedoucího OS a jeho zástupce odvolává sekce rovněž nadpoloviční většinou všech svých členů, kteří mají hlasovací právo. \
+Členkou/členem OS se může stát každá členka/člen a příznivkyně/příznivec SZ a dále každá odbornice/odborník, který není členkou/členem jiné politické strany nebo hnutí. \
+Jedna členka/člen SZ nemůže být vedoucí/vedoucím více OS. \
 (4) \
-Členové OS při volbě vedoucího sekce přihlížejí zejména k jeho odbornosti, k jeho schopnosti sekci řídit a předkládat její výsledky veřejnosti a k perspektivě jeho dlouhodobého spojení s daným politickým tématem. \
+Členství v OS vzniká \
+a) registrací členky/člena SZ v HK, \
+b) nejde-li o členku/člena SZ, registrací v HK na návrh vedoucí/vedoucího OS. \
+HK registruje žadatelku/žadatele do 7 dnů po obdržení žádosti o registraci s připojeným motivačním dopisem a zdůvodněním žádosti o členství v odborné sekci a informuje o tom vedoucí/vedoucího OS. \
+Členství v OS se vztahuje na jeden kalendářní rok bez ohledu na datum registrace v průběhu roku. \
 (5) \
-Členem OS se může stát každý člen a příznivec SZ a dále každý odborník, který není členem jiné politické strany nebo hnutí. \
-Členství ve více než třech odborných sekcích SZ se nepřipouští. \
-Jeden člen SZ nemůže být vedoucím více sekcí. \
+Členství v OS zaniká \
+a) zrušením nebo neobnovením registrace členkou/členem SZ, \
+b) rozhodnutím PSZ na návrh vedoucího OS, nejde-li o členku/člena SZ. \
+Členství v OS se obnovuje každý rok na základě výzvy vedoucí/vedoucího OS po emailu rozeslaném nejpozději měsíc před koncem kalendářního roku a potvrzením souhlasu členky/člena po emailu nejpozději do konce kalendářního roku. \
 (6) \
-Členství v OS vzniká vyplněním přihlášky ke členství v OS a jejím předáním vedoucímu sekce či jeho zástupci nebo v období před jejich zvolením při zakládání sekce ustavujícímu vedoucímu či zástupci vedoucího. \
-Ten ověří splnění podmínek členství v OS. \
+Rozhodnutí o stanovisku OS se přijímá konsenzem. \
+OS vždy ke stanovisku připojuje podrobnou důvodovou zprávu. \
+Pokud nad stanoviskem není konsenzus, hlasuje se o návrhu indikativním hlasováním. \
+Za stanoviskem, k němuž se přiklonila většina, je připojeno i alternativní stanovisko. \
+I alternativní stanovisko je doplněno samostatnou důvodovou zprávou. \
 (7) \
-Členství v odborné sekci zaniká vystoupením člena ze sekce, zánikem členství ve SZ nebo rozhodnutím sekce o vyškrtnutí člena, který se více než půl roku přes upozornění práce sekce neúčastní. \
+Stanovisko k aktuální tématice je možno v případě potřeby projednat a přijmout telefonicky nebo elektronickou cestou. \
+Vedoucí OS musí přitom vyvinout veškeré úsilí k dotázání všech členek/členů OS. \
 (8) \
-Rozhodnutí přijímá OS konsenzem. \
-Není-li ho možno dosáhnout, rozhoduje se hlasováním. \
-K rozhodnutí je potřeba nadpoloviční většiny přítomných členů OS, kteří mají hlasovací právo. \
-To neplatí pro volbu a odvolání vedoucího a jeho zástupce (viz čl. 4.3.) V závěrech jednání OS je uveden i menšinový názor, pokud ten, kdo ho vyslovil, to požaduje. \
-(9) \
-Hlasovací právo v OS mají členové, kteří se zúčastnili alespoň tří jejích jednání anebo se alespoň 3 měsíce aktivně účastnili činnosti sekce konferenčním způsobem elektronicky. \
-Účastníci ustavujícího jednání OS (viz 3.5.), pokud na ustavujícím jednání vyplnili přihlášku ke členství v OS, mají hlasovací právo počínaje ustavujícím jednáním (3.5.) \
-(10) \
-Stanovisko k aktuální tématice je možno v případě potřeby projednat a schválit telefonicky nebo elektronickou cestou. \
-Vedoucí sekce musí přitom vyvinout veškeré úsilí k dotázání všech členů OS. \
-(11) \
-Schůze OS se koná alespoň čtyřikrát ročně. \
+Schůze OS se koná alespoň 2 krát ročně. \
 Jednání může probíhat konferenčním způsobem elektronicky. \
-(12) \
-Z jednání OS se pořizují závěry, jejichž zápis schvaluje vedoucí OS nebo jím pověřený člen OS. \
-(13) \
-OS projednává témata buď z vlastní iniciativy nebo z podnětu člena nebo orgánu SZ. \
-(14) \
-Návrhy na úpravy politického nebo volebního programu vzešlé z OS předloží PSZ k projednání nejbližšímu sjezdu SZ, programové konferenci nebo republikové radě..
+(9) \
+Z jednání OS se pořizují závěry, jejichž zápis ověřuje vedoucí OS nebo některá ze zástupkyň/zástupců. \
+(10) \
+OS projednává témata buď z vlastní iniciativy nebo z podnětu členky/člena nebo orgánu SZ. \
+(11) \
+Návrhy na úpravy politického nebo volebního programu vzešlé z OS předloží členka/člen PSZ pověřený vedením OS k projednání PSZ, programové konferenci, RR, nejbližšímu sjezdu SZ.
