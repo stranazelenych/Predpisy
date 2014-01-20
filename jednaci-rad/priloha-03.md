@@ -14,6 +14,6 @@ Kandidáti bez mandátu, kteří se voleb v kroku 2 v předchozím cyklu nezúč
 Kandidáti, kteří získali mandát v kroku 2 v předchozích cyklech, jsou vyřazeni z tohoto zpracování. \
 V tomto kroku se neaplikují postupy dle písm. b a c Přílohy č. 2, místo toho jsou kandidáti s nejnižším počtem hlasů postupně vyřazeni. \
 Kandidát získává další mandát v pořadí volených mandátů, pouze pokud počet hlasů pro něj přesáhne kvótu a zároveň se stane jediným kandidátem, který není vyřazen. \
-Pokud by v tomto kroku mohlo dojít k porušení čl. 28, odst. 6 stanov, jsou kandidáti více zastoupeného pohlaví na jeho začátku vyřazeni. \
-Kandidáti, kteří odmítli kandidovat na obsazovaný mandát, jsou na začátku tohoto kroku též vyřazeni. \
+Pokud by v tomto kroku mohlo dojít k porušení čl. 28, odst. 6 nebo odst. 18 stanov, jsou kandidáti více zastoupeného pohlaví na jeho začátku vyřazeni. \
+Vyřazeni na začátku tohoto kroku jsou taky kandidáti, jejichž zvolení by obnášelo porušení jiných pravidel, kterým se volící orgán řídí. \
 Pokud jsou všichni kandidáti vyřazeni a žádný z nich nepřekročil kvótu, je daný mandát neobsazený.

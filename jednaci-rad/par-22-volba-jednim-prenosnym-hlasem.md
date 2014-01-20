@@ -7,7 +7,11 @@ Na počátku zpracování mají všechny hlasovací lístky váhu 1, během zpra
 (3) \
 Počtem hlasů pro kandidáta se rozumí součet vah platných hlasovacích lístků, na nichž má tento kandidát nejvyšší preferenci. \
 (4) \
-Kandidát je zvolen, pokud počet hlasů pro něj překročí kvótu, která je rovna podílu počtu platných odevzdaných hlasovacích lístků ku počtu volených mandátů zvýšenému o jeden. \
+Kandidát je zvolen, pokud počet hlasů pro něj překročí kvótu. \
+Kvóta při obsazování určitého mandátu je rovna podílu počtu platných odevzdaných hlasovacích lístků ku děliteli. \
+Pokud záleží na pořadí obsazovaných mandátů, je dělitelem počet mandátů předtím v této volbě obsazovaných zvýšený o počet stejných mandátů jako právě obsazovaný mandát a o jedna. \
+Stejný mandát má stejnou "důležitost", například u tzv. řadových členů RKO nebo PSZ. \
+Pokud nezáleží na pořadí obsazovaných mandátů, je dělitelem počet volených mandátů zvýšený o jedna. \
 (5) \
 Přesáhne-li počet hlasů pro kandidáta kvótu, přenášejí se nespotřebované hlasy na kandidáta s následující preferencí. \
 Pokud počet hlasů pro žádného z kandidátů nepřesáhne kvótu, je kandidát s nejnižším počtem hlasů vyřazen ze sčítání. \
