@@ -1,0 +1,40 @@
+# Mapa paragrafů Revizního řádu; e1 = 2015-11-07, e2 = 2022-11-27.
+# Přiřazeno podle obsahu (podobnost slov) a předmětu. Úsudkem: § 12 (2022) navazuje na § 14 (2015,
+# shodná úvodní věta); § 21 Dozor (2022) slučuje §§ 24–29 (2015), za předchůdce je vzat § 29.
+slug	e1	e2
+predmet-upravy-pojmy	1	1
+pusobnost-ro	2	2
+zasady-revizni-cinnosti	3	3
+zpravodajove	—	4
+evidence-podnetu	4	5
+namitka-proti-prijeti	5	—
+odvolani-proti-neprijeti	6	6
+podjatost	7	7
+odvolani-proti-rozhodnuti-ro	8	8
+ochrana-duvernych-podkladu	9	9
+spoluprace-pri-soudnim-rizeni	10	10
+vyrocni-zprava-ro	11	11
+financni-zaverka-oj	12	—
+financni-zaverka-sz	13	—
+kontrolni-cinnost	14	12
+plan-kontrolni-cinnosti	15	—
+povinnosti-revizora	16	—
+povinnosti-kontrolovaneho	17	—
+kontrolni-protokol	18	13
+namitka-kontrolovaneho	19	14
+spoluprace-pri-kontrole	20	—
+kontrola-hospodareni	21	—
+naprava-vadnych-rozhodnuti	22	16
+opatreni-po-kontrole	23	15
+dozor-zo	24	—
+dozor-mo	25	—
+dozor-ko	26	—
+dozor-rr-psz	27	—
+dozor-sjezd	28	—
+dozor	29	21
+poradkova-opatreni	—	17
+vyklad-predpisu	—	18
+vykladova-usneseni	—	19
+navrhy-zmen-predpisu	—	20
+spolecna-ustanoveni	30	22
+zaverecne-ustanoveni	31	—
