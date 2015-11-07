@@ -8,8 +8,7 @@ Tyto náležitosti jsou součástí pozvánky. \
 (3) \
 Pokud není určeno jinak, pozvánka, návrh programu jednání a materiály, které jsou podkladem pro jednání orgánu, se rozesílají nejméně pět dní před jednáním. \
 (4) \
-Svolává-li předseda výkonného orgánu jednání, je současně povinen o tom informovat předsedu příslušného revizního orgánu, vyššího revizního orgánu a vyššího výkonného orgánu. \
-Jednání orgánu je však považováno za platné i tehdy, byl-li příslušný revizní orgán o jednání informován a neúčastnil se ho. \
+Svolavatel jednání je povinen pozvánku na jednání zaslat také předsedům revizního a výkonného orgánu stejné úrovně a předsedům revizního a výkonného orgánu nejbližší vyšší úrovně. \
 (5) \
 Mimořádné jednání orgánu je svoláno tak, aby se konalo ve lhůtě 30 dní od doručení žádosti o svolání. \
 Výjimkou je mimořádný sjezd, který se koná ve lhůtě 60 dnů od doručení žádosti o svolání. \
