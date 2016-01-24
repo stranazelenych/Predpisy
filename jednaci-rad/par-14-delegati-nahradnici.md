@@ -4,7 +4,7 @@ Rada příslušné organizační jednotky, respektive PSZ, stanoví klíč pro v
 Klíč se definuje číselným poměrem, tedy např. jako 1:8 (jeden delegát za každých započatých osm členů ZO). \
 (2) \
 Je-li stanoven klíč k volbě delegátů na konferenci či na sjezd, není ZO povinna delegáty zvolit. \
-Předseda ZO je však povinen schůzi ZO svolat a předložit radě příslušné vyšší organizační jednotky zápis o rozhodnutí ZO delegáty nevolit. \
+Předseda (spolupředsedové) ZO je však povinen schůzi ZO svolat a předložit radě příslušné vyšší organizační jednotky zápis o rozhodnutí ZO delegáty nevolit. \
 (3) \
 Při volbě delegátů se početní stav dané ZO, z něhož se podle klíče určuje počet delegátů, sníží o počet členů dané ZO, kteří se MK, KK resp. sjezdu účastní podle článku 14/6/b,c stanov v případě MK, podle článku 15/5b,c,d,e stanov v případě KK, resp. Podle článku 16/5 a ii), iii) v případě sjezdu. \
 (4) \

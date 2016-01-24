@@ -12,5 +12,5 @@ Tato výjimka se nemůže uplatnit na volební komisi. \
 Pro volbu pracovních komisí jednání není nezbytné čekat na zprávu mandátové komise. \
 (4) \
 Při jednání orgánů neuvedených v odst. 1 nemusejí být pracovní orgány vytvářeny. \
-Předsedajícím je předseda příslušného orgánu. \
+Předsedajícím je spolupředseda či předseda příslušného orgánu. \
 Účastníci po zahájení jednání mohou pověřit jednoho z členů výkonem funkce mandátové, volební a návrhové komise.

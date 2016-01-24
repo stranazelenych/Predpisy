@@ -24,12 +24,12 @@ Schválená usnesení poskytuje návrhová komise zapisovateli po jejich schvál
 Celkové usnesení, obsahující schválená usnesení, se nepořizuje. \
 (9) \
 Pokud není určeno jinak, zápis se vyhotoví a rozesílá do deseti dnů po skončení jednání. \
-Za vyhotovení a rozeslání je odpovědný předseda orgánu. \
+Za vyhotovení a rozeslání je odpovědný předseda (spolupředseda) orgánu. \
 Originál (jeden stejnopis) zápisu a prezenční listinu archivuje orgán, z jehož jednání zápis vznikl, v případě sjezdu, RR, PSZ a ÚRK hlavní kancelář. \
 Každý zápis se elektronicky zasílá hlavní kanceláři. \
 Zápis z jednání plenárního a výkonného orgánu se zasílá též reviznímu orgánu na stejné úrovni a výkonnému orgánu o stupeň vyššímu. \
 Zápis z jednání revizního orgánu se posílá reviznímu orgánu o stupeň vyššímu. \
-Zápis se zpřístupňuje všem osobám, které byly nebo měly být na jednání orgánu přítomny, to neplatí v případě zápisu ze sjezdu, kdy se zápis poskytuje v neelektronické podobě jen předsedům ZO a vedoucím OS. \
+Zápis se zpřístupňuje všem osobám, které byly nebo měly být na jednání orgánu přítomny, to neplatí v případě zápisu ze sjezdu, kdy se zápis poskytuje v neelektronické podobě jen předsedům (spolupředsedům) ZO a vedoucím OS. \
 (10) \
 Jména hlasujících o převedu vyšším než 100 000 Kč (viz § 10 odstavci 7) a zápis z neveřejné části jednání (viz § 7 odstavec 11) se zpřístupňují jen členům jednajícího orgánu a členům příslušného a vyššího revizního orgánu; tato jména a tato část zápisu se uchovávají odděleně od zápisu. \
 (11) \

@@ -1,8 +1,8 @@
 ## § 13 – zvláštní ustanovení pro sjezd
 (1) \
 V případě konání řádného sjezdu rozesílá PSZ: \
-a) nejpozději 60 dnů před dnem zahájení sjezdu svolávací dopis všem předsedům KO a ZO a dále všem elektronicky dostupným členům, \
-b) nejpozději 30 dní před dnem zahájení sjezdu materiály k projednání všem předsedům KO a ZO a dále všem elektronicky dostupným členům, \
+a) nejpozději 60 dnů před dnem zahájení sjezdu svolávací dopis všem předsedům (spolupředsedům) KO a ZO a dále všem elektronicky dostupným členům, \
+b) nejpozději 30 dní před dnem zahájení sjezdu materiály k projednání všem předsedům (spolupředsedům) KO a ZO a dále všem elektronicky dostupným členům, \
 c) nejpozději 14 dní před dnem zahájením sjezdu pozvánku a navržený program jednání všem delegátům. \
 (2) \
 Program jednání vždy obsahuje zprávu o hospodaření, zprávu o činnosti PSZ a zprávu o činnosti ÚRK. \

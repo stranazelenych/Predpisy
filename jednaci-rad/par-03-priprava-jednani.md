@@ -1,8 +1,8 @@
 ## § 3 – příprava jednání
 (1) \
-Program jednání navrhuje orgán nebo jeho předseda. \
+Program jednání navrhuje orgán nebo jeho spolupředsedové či předseda. \
 (2) \
-Přípravu jednání organizuje předseda orgánu či jeho vedoucí podle stanoveného programu. \
+Přípravu jednání organizují spolupředsedové či předseda orgánu či jeho vedoucí podle stanoveného programu. \
 Při rozhodnutí o svolání orgánu k jednání vždy stanoví místo, čas, odhadovanou dobu jednání a program jednání. \
 Tyto náležitosti jsou součástí pozvánky. \
 (3) \
@@ -13,8 +13,7 @@ Svolavatel jednání je povinen pozvánku na jednání zaslat také předsedům 
 Mimořádné jednání orgánu je svoláno tak, aby se konalo ve lhůtě 30 dní od doručení žádosti o svolání. \
 Výjimkou je mimořádný sjezd, který se koná ve lhůtě 60 dnů od doručení žádosti o svolání. \
 (6) \
-Materiály pro jednání obsahují: \
-a) název materiálu, \
+Materiály pro jednání obsahují: a) název materiálu, \
 b) obsah materiálu, \
 c) návrh usnesení a případně důvodovou zprávu. \
 (7) \
@@ -26,7 +25,7 @@ d) informaci o tom, zda byl materiál a návrh projednán jinými orgány a s ja
 (8) \
 Předkládané materiály jsou zpracovány tak, aby umožnily účastníkům jednání věc posoudit a přijmout rozhodnutí. \
 (9) \
-Návrhy účastníků jednání, které mají být zahrnuty do programu jednání, předkládají navrhovatelé písemnou formou příslušnému orgánu nebo jeho předsedovi ve lhůtě, kterou orgán určí. \
+Návrhy účastníků jednání, které mají být zahrnuty do programu jednání, předkládají navrhovatelé písemnou formou příslušnému orgánu nebo jeho spolupředsedům či předsedovi ve lhůtě, kterou orgán určí. \
 (10) \
 Hlasování per rollam je přípustné pouze v případě, že si příslušný orgán stanoví způsob a podmínky platnosti takového hlasování. \
 (11) \

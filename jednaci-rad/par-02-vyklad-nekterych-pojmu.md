@@ -1,9 +1,9 @@
 ## § 2 – výklad některých pojmů
 (1) \
-Kde je uvedeno, že úkon vykoná předseda orgánu, znamená to, že ho může vykonat i jiný člen téhož orgánu. \
-Nepřítomného nebo nečinného předsedu (viz čl. 19/2 stanov, resp. čl. 28/8 stanov SZ) zastupuje ve všech úkonech zvolený místopředseda či místopředsedové v pořadí, v jakém bylo určeno jejich zastupování. \
-Není-li takového zástupce, zastupuje předsedu kterýkoli člen orgánu, jemuž předsedá, a to z pověření tohoto orgánu, a není-li takového pověření, pak z pověření předsedy nebo osoby, která ho dosud zastupovala. \
-Předseda ani jeho zástupce však sám nerozhoduje v případech, kdy je rozhodovací právo svěřeno vnitřním předpisem celému orgánu. \
+Kde je uvedeno, že úkon vykoná spolupředseda či předseda orgánu, znamená to, že ho může vykonat i jiný člen téhož orgánu. \
+Nepřítomného nebo nečinného spolupředsedu či předsedu (spolupředsedu) (viz čl. 19/2 stanov, resp. čl. 28/8 stanov SZ) zastupuje ve všech úkonech zvolený druhý spolupředseda, místopředseda či místopředsedové v pořadí, v jakém bylo určeno jejich zastupování. \
+Není-li takového zástupce, zastupuje spolupředsedu či předsedu kterýkoli člen orgánu, jemuž předsedá, a to z pověření tohoto orgánu, a není-li takového pověření, pak z pověření spolupředsedy či předsedy nebo osoby, která ho dosud zastupovala. \
+Spolupředseda či předseda ani jeho zástupce však sám nerozhoduje v případech, kdy je rozhodovací právo svěřeno vnitřním předpisem celému orgánu. \
 (2) \
 Kde je uvedeno, že sdělení se poskytuje osobně či ústně, rozumí se tím také telefonicky. \
 (3) \

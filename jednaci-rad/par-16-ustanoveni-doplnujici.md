@@ -15,5 +15,7 @@ Při zřízení určí orgán zásady činnosti a jednání skupiny. \
 (6) \
 Zvláštní ustanovení o usnášeníschopnosti konference svolané s klíčem 1:1 (viz § 12/1) vstoupí v účinnost až po změně stanov. \
 (7) \
-Lhůta pro rozeslání svolávacího dopisu na krajské konference svolané v období 9. 1. 2010 až 24. 1. 2010 se zkracuje na 20 dní.
+Lhůta pro rozeslání svolávacího dopisu na krajské konference svolané v období 9. 1. 2010 až 24. 1. 2010 se zkracuje na 20 dní. \
+(8) \
+Všude, kde se v textu mluví o předsedovi orgánu, úprava platí v přiměřené míře také pro spolupředsedu, resp. spolupředsedy.
 # ČÁST II – VOLEBNÍ ŘÁD
