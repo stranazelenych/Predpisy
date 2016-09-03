@@ -1,14 +1,15 @@
 ## § 2 – Rozpočet
 (1) \
 Všechny jednotlivé organizační jednotky včetně SZ jako celku vypracují a schválí svůj vlastní roční běžný rozpočet. \
-Republiková rada SZ (RR) schválí rozpočet pro následující rok nejpozději do 20.11., KO do 20.1. a ZO a MO do 31.1. \
-Minimální členění rozpočtu stanoví PSZ. \
-Rozpočet zasílají nejpozději do 15 dnů od schválení ZO a MO příslušné KO, podobně KO zasílají vlastní rozpočet HK. \
+Předsednictvo SZ (PSZ) předloží roční běžný rozpočet SZ pro následující rok včetně povinné důvodové zprávy do 15.11. ke schválení Republikové radě SZ (RR), která jej schválí nejpozději do 30.11. \
+KO schválí svůj roční běžný rozpočet do 20.1. a ZO a MO do 31.1. \
+Minimální členění ročního běžného rozpočtu, příp. dalších rozpočtů, stanoví PSZ směrnicí, přičemž povinnou součástí ročního běžného rozpočtu SZ jako celku je rozpočtová rezerva. \
+Roční běžný rozpočet zasílají ZO a MO příslušné KO, podobně KO zasílají vlastní roční běžný rozpočet HK ve formě zápisu z jednání OJ ve lhůtě dané Jednacím řádem SZ. \
 (2) \
-Organizační jednotka včetně SZ jako celek, která neschválí do 31.12. vlastní běžný rozpočet na následující rok, nesmí mít do schválení rozpočtu celkové měsíční náklady vyšší než jednu polovinu průměrného měsíčního běžného vydání (bez vydání na volební kampaně) této organizační jednotky za poslední tři roky. \
+Do doby schválení vlastního ročního běžného rozpočtu hospodaří organizační jednotka i SZ jako celek, v rozpočtovém provizoriu, tj. celkové měsíční výdaje nesmí být vyšší než jedna polovina průměrného měsíčního běžného výdaje (bez výdajů na volební kampaně) této organizační jednotky za minulý rok. \
 (3) \
-Povinnou přílohou každého ročního běžného rozpočtu SZ jako celku a rozpočtu volební kampaně je pětiletý výhled hospodaření SZ. \
+Povinnou přílohou každého ročního běžného rozpočtu SZ jako celku a rozpočtu volební kampaně je tříletý výhled hospodaření SZ. \
 (4) \
-Stanoví-li orgán oprávněný schvalovat roční rozpočet pravidla čerpání rozpočtových rezerv, může výkonný orgán nakládat s rezervou pouze podle těchto pravidel. \
+Výkonný orgán může nakládat s rozpočtovou rezervou na základě souhlasu orgánu schvalujícího roční běžný rozpočet nebo v souladu s pravidly čerpání rozpočtových rezerv schválených orgánem oprávněným schvalovat roční běžný rozpočet. \
 (5) \
-Rozpočet volební kampaně (PS, senátu, EP, krajských a obecních zastupitelstev) není součástí vlastního běžného rozpočtu.
+Rozpočet volební kampaně (PS, senátu, EP, krajských a obecních zastupitelstev) není součástí ročního běžného rozpočtu.
