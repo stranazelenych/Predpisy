@@ -20,7 +20,7 @@ Běžná vydání do 100 000 Kč schvaluje správce rozpočtu, který je povinen
 (6) \
 Veškeré výdaje a závazky nad 100 000 Kč schvaluje PSZ předem a poté správce rozpočtu vydá pokyn plátci rozpočtu k proplacení. \
 (7) \
-PSZ může usnesením během účetního roku přesouvat mezi jednotlivými kapitolami ročního běžného rozpočtu částky až do výše 15 procent rozpočtu prostřednictvím rozpočtových opatření, jsou však povinni zachovávat celkovou výši rozpočtu.. \
+PSZ může usnesením během účetního roku přesouvat mezi jednotlivými kapitolami ročního běžného rozpočtu částky až do výše 15 % rozpočtu prostřednictvím rozpočtových opatření, jsou však povinni zachovávat celkovou výši rozpočtu. \
 Rozpočtová opatření musí být provedena bezprostředně, nejpozději však do 30 dní od vzniku takové potřeby přesunu finančních prostředků. \
 Nedílnou součástí rozpočtového opatření je důvodová zpráva. \
 (8) \
@@ -47,4 +47,6 @@ V odůvodněných případech může být tato lhůta zkrácena, o čemž musí 
 O výsledku výběrového řízení je zadavatel povinen veřejně informovat do 7 dnů od podepsání smlouvy nebo nejpozději do 30 dnů od rozhodnutí. \
 e) Zadání a výsledek výběrového řízení musí být zveřejněn na webu a příp. intranetu SZ, pokud je zřízen. \
 f) Předseda FKK může rozhodnutí pozastavit a FKK potom musí rozhodnutí do 10 dnů přezkoumat. \
-g) Proti výsledkům výběrového řízení je možno podat protest k ÚRK, tento krok však nemá odkladný účinek.
+g) Proti výsledkům výběrového řízení je možno podat protest k ÚRK, tento krok však nemá odkladný účinek. \
+(13) \
+V hotovosti lze platit pouze výdaje do maximální výše 5 000 Kč.
