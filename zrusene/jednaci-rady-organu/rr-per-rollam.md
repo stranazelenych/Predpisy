@@ -1,4 +1,4 @@
-# Způsob a podmínky pro hlasování per rollam Republikové rady ve smyslu § 10 odst. 3 Jednacího řádu SZ
+# Způsob a podmínky pro hlasování per rollam Republikové rady
 Přijato Republikovou radou 14. 9. 2013 Usnesení k věci, která nesnese odkladu, je možno přijmout elektronickou cestou veřejným hlasováním. \
 Návrh k hlasování Republikové rady (RR) per rollam smí podat pouze: - Nejméně 1/5 všech členů RR, - Předsednictvo SZ, - Ústřední revizní komise, - Finanční kontrolní komise. \
 Hlasování vyhlašuje zástupce navrhovatele. \
