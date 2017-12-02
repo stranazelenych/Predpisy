@@ -1,4 +1,5 @@
-# Řád primárních voleb pro volby do Senátu Parlamentu České republiky
+# Řád primárních voleb pro volby do Senátu Parlamentu ČR
+Tento řád schválila Republiková rada SZ dne 25. 9. 2011. Návrh na změnu vzalo PSZ na vědomí dne 9.8. 2017 (viz par. 2, bod 3), ÚRK k návrhu doporučilo 23.10. dvě úpravy, které si PSZ osvojilo (31.10.).
 ## § 1
 (1) \
 Volby do Senátu Parlamentu České republiky (dále jen Senát) se konají každé dva roky ve třetině volebních obvodů většinovým dvoukolovým volebním systémem. \
@@ -28,10 +29,11 @@ Pokud z primárních voleb ve dvou nebo více krajích vzejdou různé kandiduj�
 (3) \
 Republikové kolo primárních voleb probíhá na schůzi RR. \
 Dle stanov RR schvaluje kandidující osoby do Senátu. \
+Součástí kandidatury (ať už samostatné, či koaliční) je písemně zpracovaný souhrn programových priorit, závazný pro dobu kampaně i návazné působení v Senátu. \
+Součástí kandidatury může být i závazek kandidáta/kandidátky, že se po případném zvolení stane součástí senátorského klubu SZ. \
 RR rozhoduje o kandidujících osobách nominovaných KK usnesením: RR schvaluje jméno příjmení jako kandidující osobu do Senátu ve volebním obvodu číslo. \
 V případě nepřijetí usnesení nebo v případě, že z KK nevzejde žádná kandidující osoba, proběhne republikové kolo dle Jednacího a volebního řádu SZ volbou do jednomandátového orgánu. \
 Osoba takto zvolená se stane kandidující osobou SZ do Senátu v příslušném volebním obvodu.
 ## § 3
 RR může odsouhlasit písemnou smlouvu o společném postupu v senátních volbách. \
-Na základě této smlouvy může RR odsouhlasit volební obvody, ve kterých SZ nepostaví žádnou kandidující osobu. \
-Tento řád schválila Republiková rada SZ dne 25. září 2011.
+Na základě této smlouvy může RR odsouhlasit volební obvody, ve kterých SZ nepostaví žádnou kandidující osobu.
