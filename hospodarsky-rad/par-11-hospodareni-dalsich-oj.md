@@ -12,6 +12,6 @@ V případě kolektivního rozhodnutí hlasováním nesou členové orgánu, hla
 Při ukončení činnosti organizační jednotky SZ má nárok užívat majetek jednotka o stupeň vyšší. \
 O způsobu majetkového vypořádání se podává zpráva PSZ. \
 (5) \
-Pokladníci a další osoby oprávněné nakládat s finančními prostředky v pokladně a na bankovním účtu organizační jednotky uzavřou se SZ smlouvu, v níž se zavážou k řádnému vyúčtování svěřených prostředků a dodržování Metodického pokynu - manuálu pokladníka. \
+Pokladníci a další osoby oprávněné nakládat s finančními prostředky v pokladně a na bankovním účtu organizační jednotky, uzavřou se SZ smlouvu, v níž se zavážou k řádnému vyúčtování svěřených prostředků a dodržování Metodického pokynu - manuálu pokladníka. \
 (6) \
-Správnost vynaložení každého výdaje stvrzují na příslušném dokladu dva podpisy - jednak plátce, jednak správce rozpočtu
+Správnost vynaložení každého výdaje stvrzují na příslušném dokladu dva podpisy - jednak plátce, jednak správce rozpočtu.

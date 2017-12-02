@@ -13,8 +13,8 @@ Příjmy a výdaje volební kampaně se ve zprávě vykazují samostatně. \
 Nestanoví-li PSZ jinak, jsou KO, MO, ZO povinny jednou ročně spolu se zprávou o hospodaření zasílat do HK originály účetních dokladů. \
 RKO může nařídit MO a ZO zasílat kopie zprávy o hospodaření a kopie účetních dokladů krajské organizaci. \
 (5) \
-Zpráva o hospodaření KO, MO, ZO se zasílá nejpozději do 31.1. do HK. \
-V případě KO je nedílnou součástí zprávy o hospodaření revizní zpráva vypracovaná krajskou revizní komisí \
+Zpráva o hospodaření KO, MO, ZO se zasílá nejpozději do 31. 1. do HK. \
+V případě KO je nedílnou součástí zprávy o hospodaření revizní zpráva vypracovaná krajskou revizní komisí. \
 (6) \
 Zpráva o hospodaření SZ se předkládá k vyjádření RR nejpozději do 30. 6. Nedílnou součástí zprávy o hospodaření SZ je revizní zpráva vypracovaná Finanční kontrolní komisí SZ (FKK). \
 (7) \
