@@ -11,9 +11,8 @@ Maximální výše odměny je rovna odměně uvolněného starosty obce dle prav
 (4) \
 Uvolněná placená osoba může pobírat odměnu pouze pokud:
 - není uvolněna pro veřejnou funkci
-- nevykonává jiný pracovní či ekvivalentní úvazek o rozsahu větším než 0.25
-- případně si nevydělá jako OSVČ či obdobnou formou více než 25 % průměrné roční mzdy v ČR. \
-Do limitu výdělku se nezapočítávají odměny za neuvolněné veřejné funkce, naopak se do tohoto limitu započítávají odměny za činnosti ve statutárních a kontrolních orgánech obchodních společností, včetně těch souvisejících s výkonem veřejné funkce. \
+- nevykonává jiný pracovní či ekvivalentní úvazek o rozsahu větším než 0,25
+- případně si nevydělá jako OSVČ či obdobnou formou více než 25 % průměrné roční mzdy v ČR. # Do limitu výdělku se nezapočítávají odměny za neuvolněné veřejné funkce, naopak se do tohoto limitu započítávají odměny za činnosti ve statutárních a kontrolních orgánech obchodních společností, včetně těch souvisejících s výkonem veřejné funkce. \
 (5) \
 Pro kontrolu tohoto ustanovení slouží povinné přiznání příjmů a majetku, který je uvolněná placená osoba povinna předložit do 30. 6. běžného roku FKK. \
 (6) \

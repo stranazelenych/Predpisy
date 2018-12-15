@@ -37,15 +37,16 @@ HK je povinna v nejbližším možném termínu, nejpozději však do 30 dnů po
 (11) \
 Správnost vynaložení každého výdaje stvrzují svým podpisem na příslušném dokladu správce i plátce rozpočtu. \
 (12) \
-Výběrové řízení a) Výběrové řízení se vypisuje na každé pracovní místo, dohodu o práci, smlouvu o díle nebo zakázku, jejichž výše nákladů či cena přesáhne 200 000 Kč. V odůvodněných případech může PSZ po souhlasu předsedy FKK zadat zakázku, pracovní místo, dohodu o práci nebo smlouvu o díle i bez výběrového řízení. \
-b) Výběrové řízení vyhlašuje a jeho bližší podmínky stanovuje PSZ nebo výkonný orgán OJ. \
-c) Účastníky výběrového řízení nemohou být osoby, které rozhodují o výběrovém řízení nebo jej kontrolují, a subjekty, jejichž účastí by došlo k porušení zásad rovné soutěže. \
-Dojde-li u osoby, která o výsledku výběrového řízení rozhoduje či řízení kontroluje, ke střetu zájmu osobního se zájmem SZ, je povinna oznámit tuto skutečnost a nezúčastnit se rozhodování nebo kontroly v dotyčné věci. \
-d) Zadání výběrového řízení musí být zveřejněno nejpozději 10 dnů před koncem lhůty pro podání přihlášek. \
+Výběrové řízení
+- Výběrové řízení se vypisuje na každé pracovní místo, dohodu o práci, smlouvu o díle nebo zakázku, jejichž výše nákladů či cena přesáhne 200 000 Kč. V odůvodněných případech může PSZ po souhlasu předsedy FKK zadat zakázku, pracovní místo, dohodu o práci nebo smlouvu o díle i bez výběrového řízení.
+- Výběrové řízení vyhlašuje a jeho bližší podmínky stanovuje PSZ nebo výkonný orgán OJ.
+- Účastníky výběrového řízení nemohou být osoby, které rozhodují o výběrovém řízení nebo jej kontrolují, a subjekty, jejichž účastí by došlo k porušení zásad rovné soutěže. \
+Dojde-li u osoby, která o výsledku výběrového řízení rozhoduje či řízení kontroluje, ke střetu zájmu osobního se zájmem SZ, je povinna oznámit tuto skutečnost a nezúčastnit se rozhodování nebo kontroly v dotyčné věci.
+- Zadání výběrového řízení musí být zveřejněno nejpozději 10 dnů před koncem lhůty pro podání přihlášek. \
 V odůvodněných případech může být tato lhůta zkrácena, o čemž musí být bezprostředně informován příslušný revizní orgán. \
-O výsledku výběrového řízení je zadavatel povinen veřejně informovat do 7 dnů od podepsání smlouvy nebo nejpozději do 30 dnů od rozhodnutí. \
-e) Zadání a výsledek výběrového řízení musí být zveřejněn na webu a příp. intranetu SZ, pokud je zřízen. \
-f) Předseda FKK může rozhodnutí pozastavit a FKK potom musí rozhodnutí do 10 dnů přezkoumat. \
-g) Proti výsledkům výběrového řízení je možno podat protest k ÚRK, tento krok však nemá odkladný účinek. \
+O výsledku výběrového řízení je zadavatel povinen veřejně informovat do 7 dnů od podepsání smlouvy nebo nejpozději do 30 dnů od rozhodnutí.
+- Zadání a výsledek výběrového řízení musí být zveřejněn na webu a příp. intranetu SZ, pokud je zřízen.
+- Předseda FKK může rozhodnutí pozastavit a FKK potom musí rozhodnutí do 10 dnů přezkoumat.
+- Proti výsledkům výběrového řízení je možno podat protest k ÚRK, tento krok však nemá odkladný účinek. \
 (13) \
 V hotovosti lze platit pouze výdaje do maximální výše 5 000 Kč.

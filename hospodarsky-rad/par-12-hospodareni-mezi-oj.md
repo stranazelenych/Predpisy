@@ -8,8 +8,7 @@ Za vydání záloh pokladníkům krajských organizací v souladu se schválený
 Pokladník KO je zodpovědný za vydání finančních prostředků pokladníkům ZO v souladu se schváleným ročním běžným rozpočtem KO s ustanoveními tohoto řádu a usneseními rady KO. \
 Toto ustanovení platí obdobně pro pokladníky základních organizací, které jsou součástí MO, ve vztahu k pokladníkovi MO. \
 (3) \
-HK je povinna do 30 dnů od předložení zprávy o hospodaření za uplynulý rok a ročního běžného rozpočtu na příslušný kalendářní rok, který schválila krajské konference, vyplatit krajské organizaci alespoň 50 % z prostředků, které jim podle rozpočtu SZ náležejí, zbývající část nejpozději do 30.9. \
-PSZ je v této věci oprávněno hlavní kanceláři udělit výjimku. \
+HK je povinna do 30 dnů od předložení zprávy o hospodaření za uplynulý rok a ročního běžného rozpočtu na příslušný kalendářní rok, který schválila krajské konference, vyplatit krajské organizaci alespoň 50 % z prostředků, které jim podle rozpočtu SZ náležejí, zbývající část nejpozději do 30. 9. PSZ je v této věci oprávněno hlavní kanceláři udělit výjimku. \
 (4) \
 KO převede základním organizacím alespoň 50 % z prostředků, které jim dle ročního běžného náleží, nejpozději do 15 dní od nabytí finančních prostředků KO dle § 12 odst. 3, zbývající část do 15.10. \
 (5) \
