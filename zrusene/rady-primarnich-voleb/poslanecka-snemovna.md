@@ -1,15 +1,14 @@
-# Řád primárních voleb Strany zelených pro volby do Poslanecké sněmovny Parlamentu ČR
-Návrh přijat usnesením ÚRK č. 48/2016 ze dne 3. 10. 2016, finálně schválen usnesením PSZ č. 35/2017 ze dne 24. 2. 2017
+# Řád primárních voleb pro volby do PS PČR 2017
 ## § 1 – Vyhlášení primárních voleb
 (1) \
-Primární volby v případě řádných voleb včetně. termínů jednotlivých kol vyhlašuje Předsednictvo SZ (dále jen "PSZ") nejpozději 190 dnů před koncem volebního období Poslanecké sněmovny. \
+Primární volby v případě řádných voleb včetně termínů jednotlivých kol vyhlašuje Předsednictvo SZ (dále jen "PSZ") nejpozději 190 dnů před koncem volebního období Poslanecké sněmovny. \
 Pokud tak PSZ neučiní, jsou primární volby vyhlášeny automaticky 189. den před koncem volebního období, kdy na základní kolo je vyčleněno 30 dnů, na krajské kolo 60 dnů a zbývající čas je vyčleněn na republikové kolo primárních voleb. \
 (2) \
 Primární volby v případě řádných voleb jsou tříkolové a to dle § 2 až § 4. \
 (3) \
 Primární volby v případě předčasných voleb včetně termínů jednotlivých kol vyhlašuje PSZ v nejbližším možném termínu od okamžiku vzniku právních skutečností vedoucích k vyhlášení předčasných voleb podle platné legislativy. \
 Pokud tak PSZ neučiní, vyhlásí primární volby včetně termínů jednotlivých kol Republiková rada. \
-Primární volby v případě předčasných voleb mohou být rozhodnutím PSZ jen dvoukolové a to dle § 3 a § 4.
+Primární volby v případě předčasných voleb mohou být rozhodnutím PSZ jen dvoukolové, a to dle § 3 a § 4.
 ## § 2 – Základní kolo primárních voleb
 (1) \
 Základní kolo primárních voleb probíhá na členské schůzi základní organizace. \
@@ -36,12 +35,12 @@ Volí se maximálně tolik kandidátů, kolik jich stanovuje zákon o volbách n
 Maximální počet míst nemusí být naplněn, v takovém případě může zbývající místa doplnit Rada krajské organizace. \
 KK volí také náhradníky, případně může náhradníky určit Rada krajské organizace. \
 (5) \
-Na volby se uplatní čl. 28 odst. 6 Stanov SZ (tzv. gender pravidlo). \
+Na volby se uplatní čl. 28 odst. 6 Stanov SZ (dále jen "genderové pravidlo"). \
 (6) \
 Volba na první tři místa kandidátní listiny probíhá jako většinová volba do jednomandátového orgánu. \
 (7) \
-Volba na další místa kandidátní listiny a volba náhradníků probíhá jako volba do jednoho či několika vícemandátových orgánů a to dle rozhodnutí KK. \
-V případě většinové vícemandátové volby je pořadí zvolených kandidátů určeno po každém kole volby počtem získaných hlasů v daném kole s přihlédnutím k genderovému pravidlu. \
+Volba na další místa kandidátní listiny a volba náhradníků probíhá jako volba do jednoho či několika vícemandátových orgánů, a to dle rozhodnutí KK. \
+V případě většinové vícemandátové volby je pořadí zvolených kandidátů určeno po každém kole volby počtem získaných hlasů v daném kole s při dodržení genderového pravidla. \
 Při rovnosti hlasů rozhoduje los. \
 (8) \
 Dojde-li mezi jednotlivými koly primárních voleb k uzavření smlouvy nebo dohody o koalici nebo jiné formě volební spolupráce s jinými subjekty, která sníží počet kandidátů připadajících SZ, zůstávají výsledky předchozích kol primárních voleb v platnosti. \
@@ -68,13 +67,14 @@ Konečná podoba kandidátní listiny osob nominovaných SZ musí splňovat usta
 Volebního zmocněnce a náhradníka volebního zmocněnce zvoleného v krajském kole primárních voleb schvaluje PSZ. \
 V případě, že volební zmocněnec nebo náhradník zmocněnce nebyl zvolen, určí jej PSZ. \
 Volebního zmocněnce může odvolat pouze PSZ prostřednictvím statutárního zástupce.
-## § 5 – Závěrečná ustanovení
+## § 5 – Vyhodnocení voleb
 (1) \
-Tento Řád primárních voleb Strany zelených pro volby do Poslanecké sněmovny Parlamentu ČR (dále jen "Řád") vstupuje v platnost okamžikem jeho schválení Republikovou radou. \
+Za volební subjekt, na jehož formaci se Strana zelených podílela, případně který veřejně podpořila, předloží PSZ Republikové radě Zprávu o vyhodnocení voleb, a to nejpozději 180 dní od konání voleb. \
+Zpráva obsahuje: (a) Datum voleb (b) Jmenný seznam všech kandidátů a kandidátek (c) V případě společné kandidátky název dalších politických subjektů a důvod společné kandidatury (d) Plánovaný rozpočet předvolební kampaně a konečné vyúčtování (za celý subjekt) (e) Výsledky voleb (počet získaných mandátů/náhradníků, zastoupení v koalici/opozici, atd.) (f) Stručný popis předvolební strategie včetně důvodů, proč byla strategie zvolena, následné povolební vyhodnocení strategie a v čem se osvědčila/ neosvědčila, případně doporučení pro příští cyklus voleb."
+## § 6 – Závěrečná ustanovení
+(1) \
+Tento Řád primárních voleb Strany zelených pro volby do Poslanecké sněmovny Parlamentu ČR (dále jen "Řád") vstupuje v platnost i v účinnost okamžikem jeho schválení Republikovou radou. \
 (2) \
-Tento Řád vstupuje v účinnost 30 dní po nabytí platnosti. \
-(3) \
 Tento Řád ruší všechny předchozí Řády primárních voleb SZ pro volby do Poslanecké sněmovny Parlamentu ČR včetně voleb mimořádných. \
-(4) \
-Všude, kde se v Řádu mluví o členovi, kandidátovi, předsedovi a poslanci, úprava platí také pro členku, kandidátku, předsedkyni a poslankyni. \
-Zpracovali: za ÚRK Tomáš Průša, za PSZ Matěj Stropnický
+(3) \
+Všude, kde se v Řádu mluví o členovi, kandidátovi, předsedovi a poslanci, úprava platí také pro členku, kandidátku, předsedkyni a poslankyni.
