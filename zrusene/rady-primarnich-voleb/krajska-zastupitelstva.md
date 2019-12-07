@@ -1,4 +1,4 @@
-# Řád primárních voleb pro volby do zastupitelstev krajů (ZK)
+# Řád primárních voleb pro volby do zastupitelstev krajů
 ## § 1
 (1) \
 Primární volby do ZK vyhlásí RKO tak, aby se krajské kolo primárních voleb mohlo uskutečnit nejpozději 90 dnů před konáním krajských voleb. \
@@ -43,5 +43,9 @@ KK se po projednání řádného programu přeruší a sejde se znovu tak, aby m
 (3) \
 Průběh primárních voleb nebo jejich výsledky se upraví tak, aby v každé po sobě jdoucí trojici kandidujících osob byla alespoň jedna osoba opačného pohlaví, je-li k dispozici. \
 KK může rozhodnout i o striktním střídání osob opačného pohlaví (zipu). \
-Obdobně může RKO na základě zmocnění KK přistoupit k úpravě pořadí kandidujících osob v části kandidátky zvolené vícemandátově, aby zastoupení v této části kandidátky reprezentovalo přiměřeně rovnoměrně jednotlivé okresy. \
-Tento řád schválila Republiková rada SZ dne 25. září 2011.
+Obdobně může RKO na základě zmocnění KK přistoupit k úpravě pořadí kandidujících osob v části kandidátky zvolené vícemandátově, aby zastoupení v této části kandidátky reprezentovalo přiměřeně rovnoměrně jednotlivé okresy.
+## § 4
+Po volbách do zastupitelstva kraje předloží RKO zprávu o vyhodnocení voleb za volební subjekt, na jehož formaci se Strana zelených podílela. \
+Zprávu předloží k rukám spolupředsedkyně / spolupředsedy PSZ, případně pověřeného člena PSZ, a to nejpozději 180 dní po konání voleb. \
+Zprávu též předkládá RKO na vědomí KK na jejím nejbližším zasedání. \
+Zpráva o vyhodnocení obsahuje: (a) Datum voleb (b) Jmenný seznam všech kandidátů a kandidátek (c) V případě společné kandidátky název dalších politických subjektů a důvod společné kandidatury (d) Plánovaný rozpočet předvolební kampaně a konečné vyúčtování (za celý subjekt) (e) Výsledky voleb (počet získaných mandátů/náhradníků, zastoupení v koalici/opozici, atd.) (f) Stručný popis předvolební strategie včetně důvodů, proč byla strategie zvolena, následné povolební vyhodnocení strategie a v čem se osvědčila/ neosvědčila, případně doporučení pro příští cyklus voleb."
