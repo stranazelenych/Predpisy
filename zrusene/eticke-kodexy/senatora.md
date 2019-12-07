@@ -1,5 +1,5 @@
 # Etický kodex senátora/senátorky za Stranu zelených
-Etický kodex senátora/senátorky za Stranu zelených byl schválen Republikovou radou dne 7. listopadu 2015.
+Etický kodex senátora/senátorky za Stranu zelených byl schválen Republikovou radou dne 7. listopadu 2015 a je předkládán ve znění změn, které přijala Republiková rada v Olomouci dne 7. prosince 2019.
 ### Preambule
 Já, senátor/ka Parlamentu České republiky zvolený/á za Stranu zelených, vědom/a si důvěry občanů ve mě vloženou, chápu výkon mandátu jako veřejnou službu, za niž nesu odpovědnost, a proto právní předpisy České republiky týkající se výkonu této funkce dobrovolně doplňuji respektováním následujících závazků:
 ### Základní ustanovení
@@ -37,7 +37,8 @@ Senátor/ka neuvádí vědomě v omyl veřejnost, ani ostatní senátory a sená
 ### Oznámení o činnostech, příjmech a majetku
 13. \
 Senátor/ka odevzdá v souladu se zákonem č. 159/2006. \
-Sb., o střetu zájmů, vždy do 30. června následujícího roku oznámení o činnostech, majetku, příjmech, darech a závazcích. \
+Sb., o střetu zájmů, vždy do
+30. června následujícího roku oznámení o činnostech, majetku, příjmech, darech a závazcích. \
 Tyto údaje souvisí s výkonem funkce a umožňují kontrolu senátorské činnosti.
 14. \
 Nad rámec zákonných povinností odevzdá senátor/ka do 30 dnů ode dne vzniku funkce oznámení o stavu majetku ke dni vzniku funkce v rozsahu analogickém k oznámení dle zákona č 159/2006 Sb., o střetu zájmů, zejména pak informace o movitém, nemovitém a finančním majetku, vlastnictví cenných papírů, účasti v obchodních společnostech a nesplacených finančních závazcích.
@@ -106,5 +107,9 @@ Všechny informace týkající se transparentního vedení kampaní jsou dohleda
 Senátor/ka tyto informace zveřejňuje, i pokud se jedná o koaličního kandidáta/kandidátku, pro kterého realizaci volební kampaně zajišťuje jiná strana.
 ### Závěrečná ustanovení
 37. \
-Senátor/ka se ztotožňuje s principy tohoto Kodexu a při výkonu svého mandátu se zavazuje jeho obsahem řídit. 38. Ustanovení tohoto Kodexu, která nejsou bezprostředně vázána na vznik či výkon mandátu senátora, platí i pro kandidátky a kandidáty na senátora za Stranu zelených. \
+Senátor/ka se ztotožňuje s principy tohoto Kodexu a při výkonu svého mandátu se zavazuje jeho obsahem řídit.
+38. \
+Ustanovení tohoto Kodexu, která nejsou bezprostředně vázána na vznik či výkon mandátu senátora, platí i pro kandidátky a kandidáty na senátora za Stranu zelených.
+39. \
+Pro senátora/senátorku, který/která není členem/členkou Strany zelených a zároveň kandiduje či byl/byla zvolen/a jako koaliční kandidát/ka platí tento etický kodex přiměřeně. \
 Jméno kandidáta/kandidátky do Senátu: Místo: Datum: Podpis:
