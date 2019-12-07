@@ -9,4 +9,8 @@ Pokud ani ve druhém kole nezíská žádný kandidát nadpoloviční většinu 
 Je-li navržen na funkci pouze jeden kandidát a neobdrží nadpoloviční většinu hlasů, volební komise vyhlásí nové volby. \
 (4) \
 Při rovnosti hlasů mezi kandidáty, kteří dosáhli počtu hlasů potřebného ke zvolení, rozhoduje se mezi nimi novou volbou. \
-Pokud i při opakované volbě nastane rovnost hlasů, rozhodne se mezi kandidáty losem.
+Pokud i při opakované volbě nastane rovnost hlasů, rozhodne se mezi kandidáty losem. \
+(5) \
+V případě, že účastníci jednání mají k dispozici technicky spolehlivá hlasovací zařízení a je dostatečně zajištěna tajnost hlasování, může orgán rozhodnout, že většinová jednomandátová volba bude probíhat pomocí těchto hlasovacích zařízení. \
+V takovém případě je každému kandidátovi přiřazeno tlačítko na hlasovacím zařízení odpovídají pořadovému číslu kandidáta určeného podle § 17 odst. 4. Volba probíhá zmáčknutím tlačítka na hlasovacím zařízení. \
+Orgán může určit, že pomocí hlasovacího zařízení bude možné vyjádřit i volbu proti všem kandidátům a v takovém případě přidělí této možnosti tlačítko na hlasovacím zařízení.

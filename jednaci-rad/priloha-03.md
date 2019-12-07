@@ -1,4 +1,4 @@
-# Příloha č. 3 – Jednacího řádu SZ
+# Příloha č. 3 – Volebního řádu SZ
 Postup sčítání hlasů jedním přenosným hlasem ve volbě podle § 22, odst. 6 Pořadí volených mandátů se určí podle následujících principů: předseda voleného orgánu je první v pořadí. \
 Pořadí mezí místopředsedy je stejné jako pořadí, ve kterém zastupují předsedu. \
 Členové orgánu bez funkce v orgánu jsou poslední v pořadí. \
