@@ -1,4 +1,4 @@
-## § 20 – většinová jednomandátová volba
+## § 23 – Většinová jednomandátová volba
 (1) \
 Kandidát je zvolen, pokud získá nadpoloviční většinu hlasů. \
 Pokud žádný kandidát nadpoloviční většinu hlasů nezíská, koná se druhé kolo voleb. \
@@ -6,11 +6,12 @@ Do druhého kola postupují dva kandidáti, kteří v prvním kole získali nejv
 (2) \
 Pokud ani ve druhém kole nezíská žádný kandidát nadpoloviční většinu hlasů, konají se nové volby. \
 (3) \
-Je-li navržen na funkci pouze jeden kandidát a neobdrží nadpoloviční většinu hlasů, volební komise vyhlásí nové volby. \
+Je-li na funkci navržen pouze jeden kandidát a neobdrží nadpoloviční většinu hlasů, volební komise vyhlásí nové volby. \
 (4) \
-Při rovnosti hlasů mezi kandidáty, kteří dosáhli počtu hlasů potřebného ke zvolení, rozhoduje se mezi nimi novou volbou. \
+Při rovnosti hlasů mezi kandidáty, kteří dosáhli počtu hlasů potřebného k postupu do druhého kola, se mezi nimi rozhoduje novou volbou. \
 Pokud i při opakované volbě nastane rovnost hlasů, rozhodne se mezi kandidáty losem. \
 (5) \
 V případě, že účastníci jednání mají k dispozici technicky spolehlivá hlasovací zařízení a je dostatečně zajištěna tajnost hlasování, může orgán rozhodnout, že většinová jednomandátová volba bude probíhat pomocí těchto hlasovacích zařízení. \
-V takovém případě je každému kandidátovi přiřazeno tlačítko na hlasovacím zařízení odpovídají pořadovému číslu kandidáta určeného podle § 17 odst. 4. Volba probíhá zmáčknutím tlačítka na hlasovacím zařízení. \
+V takovém případě je každému kandidátovi přiřazeno tlačítko na hlasovacím zařízení odpovídají pořadovému číslu kandidáta určeného podle § 20/4. \
+Volba probíhá zmáčknutím tlačítka na hlasovacím zařízení. \
 Orgán může určit, že pomocí hlasovacího zařízení bude možné vyjádřit i volbu proti všem kandidátům a v takovém případě přidělí této možnosti tlačítko na hlasovacím zařízení.

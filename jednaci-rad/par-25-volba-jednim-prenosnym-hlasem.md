@@ -1,4 +1,4 @@
-## § 22 – volba jedním přenosným hlasem
+## § 25 – Volba jedním přenosným hlasem
 (1) \
 Volbu jedním přenosným hlasem lze použít při volbě jednoho nebo více mandátů. \
 (2) \
@@ -25,8 +25,8 @@ Podrobnosti postupů dle tohoto odstavce stanoví Příloha č. 3. \
 Pokud po ukončení zpracování hlasovacích lístků nejsou obsazeny všechny mandáty, koná se na neobsazené mandáty nová volba. \
 (8) \
 Pro sčítání hlasů se používá počítačový program, který splňuje pravidla pro sčítání hlasů uvedená v Přílohách č. 2 a 3 a je dostupný ke stažení na veřejně dostupné webové stránce. \
-Volební komise je povinna na vyžádání poskytnout kterémukoli delegátu: \
-a) kompletní zdrojové texty všech použitých programů \
-b) všechny použité programy ve spustitelném tvaru \
-c) popis nastavení všech jejich parametrů a použitou metodiku zpracování \
+Volební komise je povinna na vyžádání poskytnout kterémukoli delegátovi: \
+a) kompletní zdrojové texty všech použitých programů; \
+b) všechny použité programy ve spustitelném tvaru; \
+c) popis nastavení všech jejich parametrů a použitou metodiku zpracování; \
 d) po vyhlášení výsledků volby též úplné soubory obsahující údaje ze všech hlasovacích lístků včetně popisu jejich datového formátu.

@@ -1,13 +1,14 @@
-## § 4 – usnášeníschopnost
+## § 4 – Usnášeníschopnost
 (1) \
-Účastníkem jednání orgánu se rozumí člen orgánu či zvolený delegát podle článku 13 stanov. \
+Kdo se účastní jednání orgánu nebo jeho části, je: \
+a) účastníkem s hlasem rozhodujícím v případě členů orgánu či zvolených delegátů s hlasem rozhodujícím; \
+b) účastníkem s hlasem poradním, pokud tak určují stanovy a není účastníkem s hlasem rozhodujícím; \
+c) hostem v ostatních případech. \
 (2) \
-Každý orgán se může platně usnášet, je-li jeho jednání přítomna nadpoloviční většina účastníků, přičemž účastníci, kteří se podle stanov jednání účastní z titulu své funkce nebo postavení, aniž musejí být voleni, se do počtu, z něhož se vypočítává nadpoloviční většina, nezahrnují. \
+Každý orgán se může platně usnášet, je-li jeho jednání přítomna nadpoloviční většina účastníků s hlasem rozhodujícím. \
 Tato podmínka platí po celou dobu jednání. \
-Výjimkou je členská schůze základní organizace (viz § 11), jednání sjezdu (viz § 13/3) a jednání konference podle § 12/1. \
+Výjimkou je členská schůze základní organizace (§ 13/1), jednání konference (§ 14/1) a jednání sjezdu (§ 15/3). \
 (3) \
-K platnosti usnesení každého orgánu je třeba souhlasu nadpoloviční většiny hlasujících účastníků, pokud není určeno jinak. \
+K přijetí usnesení je vždy třeba souhlasu nadpoloviční většiny hlasujících účastníků s hlasem rozhodujícím, pokud není určeno, že je k přijetí třeba vyššího podílu hlasů. \
 (4) \
-Schopnost odborných sekcí se usnášet může upravit řád odborných sekcí případně řády jednotlivých sekcí odlišně. \
-(5) \
-Účast na jednání každého orgánu SZ stvrzují jednající osoby a hosté podpisem do prezenční listiny.
+Schopnost odborných sekcí se usnášet může upravit řád odborných sekcí, případně řády jednotlivých sekcí, odlišně.

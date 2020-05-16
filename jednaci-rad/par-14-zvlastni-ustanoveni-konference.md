@@ -1,15 +1,15 @@
-## § 12 – zvláštní ustanovení pro KK
+## § 14 – Zvláštní ustanovení pro konference
 (1) \
-Krajská konference, která byla svolána s klíčem 1:1, je usnášeníschopná půl hodiny po zahájení i za nepřítomnosti nadpoloviční většiny svých členů za předpokladu, že byla řádně svolána. \
-V tomto případě však lze hlasovat pouze o bodech, které byly v rozesílaném programu výslovně uvedeny. \
-Toto ustanovení vstoupí v účinnost až po změně stanov - viz § 16/6. \
-Poklesne-li počet přítomných pod tři nebo pod jednu pětinu členů KO, stává se i tato krajská konference neusnášeníschopnou. \
+Krajská konference, která byla svolána s klíčem 1: 1 nebo 1: 2, je usnášeníschopná půl hodiny po zahájení i za nepřítomnosti nadpoloviční většiny svých členů za předpokladu, že byla řádně svolána. \
+V tomto případě však lze hlasovat pouze o bodech, které byly v rozeslaném programu výslovně uvedeny. \
+Poklesne-li počet přítomných pod tři nebo nebo u KK svolané s klíčem 1: 1 pod jednu třetinu nebo u KK svolané s klíčem 1: 2 pod jednu pětinu členů KO, stává se i tato KK neusnášeníschopnou. \
 (2) \
-Svolávací dopis na KK rozesílá předseda (spolupředseda) KO předsedům (spolupředsedům) ZO a všem členům KO, kteří přijímají elektronickou poštu, nejpozději 30 dnů před konáním konference. \
+Svolávací dopis na KK rozesílá předseda KO všem členům KO nejpozději jeden měsíc před konáním konference a nejpozději 14 dní před konáním konference, je-li KK svolána s klíčem 1: 1. \
 (3) \
-Pozvánku a materiály podle navrženého programu rozesílá předseda (spolupředseda) KO všem delegátům, a to nejpozději 14 dní před konáním konference. \
+Pozvánku a materiály podle navrženého programu rozesílá předseda KO všem jejím členům nejpozději 7 dní před konáním konference. \
 (4) \
-Zápis podepisuje zástupce pracovního předsednictva, předseda (spolupředsedové) KO a ověřovatel. \
-Zápis nechá předseda (spolupředsedové) KO zhotovit a rozeslat do 10 dnů od konání KK. \
+Pokud o svolání požádají aspoň dvě pětiny všech ZO, konference musí být svolána tak, aby se konala do 45 dní od doručení žádosti. \
 (5) \
-Pro přípravu a konání městské konference se použijí přiměřeně ustanovení pro přípravu a konání KK.
+Je-li v průběhu jednání KK nebo bezprostředně v návaznosti na toto jednání vyhlášeno hlasování per rollam, neskončí mandát delegátů dříve, než dojde k ukončení tohoto hlasování. \
+(6) \
+Pro přípravu a konání městské konference se použijí obdobně ustanovení pro přípravu a konání KK.

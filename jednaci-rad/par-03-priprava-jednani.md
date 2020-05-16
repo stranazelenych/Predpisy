@@ -1,32 +1,35 @@
-## § 3 – příprava jednání
+## § 3 – Příprava jednání
 (1) \
-Program jednání navrhuje orgán nebo jeho spolupředsedové či předseda. \
+Program jednání navrhuje orgán nebo jeho předseda. \
 (2) \
-Přípravu jednání organizují spolupředsedové či předseda orgánu či jeho vedoucí podle stanoveného programu. \
-Při rozhodnutí o svolání orgánu k jednání vždy stanoví místo, čas, odhadovanou dobu jednání a program jednání. \
-Tyto náležitosti jsou součástí pozvánky. \
+Přípravu jednání organizuje předseda orgánu a svolává jej svolávacím dopisem, který obsahuje navrhovaný čas zahájení jednání, obec, kde se bude jednání konat, a případně klíč pro volbu delegátů. \
+Svolávací dopis lze nahradit pozvánkou. \
 (3) \
-Pokud není určeno jinak, pozvánka, návrh programu jednání a materiály, které jsou podkladem pro jednání orgánu, se rozesílají nejméně pět dní před jednáním. \
+Pozvánka obsahuje čas, odhadovanou dobu jednání, návrh programu jednání a s výjimkou jednání online místo jednání. \
+Z předmětu či označení zprávy, jejíž součástí je pozvánka, musí být jasně patrné, že zpráva pozvánku obsahuje. \
+Pokud není určeno jinak, pozvánka a materiály, které jsou podkladem pro jednání orgánu, se rozesílají nejméně pět dní před jednáním. \
 (4) \
-Svolavatel jednání je povinen pozvánku na jednání zaslat také předsedům revizního a výkonného orgánu stejné úrovně a předsedům revizního a výkonného orgánu nejbližší vyšší úrovně. \
+V naléhavých případech, nebo pokud to z objektivních důvodů nebylo možné dříve (například usnesení přijaté méně než 5 dní před konáním jednání), lze materiály k projednání předložit i po lhůtách uvedených v § 3/3, § 14/3, § 15/1 a § 16/2. \
 (5) \
-Mimořádné jednání orgánu je svoláno tak, aby se konalo ve lhůtě 30 dní od doručení žádosti o svolání. \
-Výjimkou je mimořádný sjezd, který se koná ve lhůtě 60 dnů od doručení žádosti o svolání. \
+Svolavatel jednání je povinen rozeslat pozvánku a svolávací dopis na jednání: \
+a) všem členům příslušné organizační jednotky nebo všem členům strany v případě orgánu republikové úrovně; \
+b) předsedům revizního a výkonného orgánu nejbližší vyšší úrovně; \
+c) pověřeným členům revizního a výkonného orgánu nejbližší vyšší úrovně, jsou-li takoví. \
 (6) \
-Materiály pro jednání obsahují: a) název materiálu, \
-b) obsah materiálu, \
-c) návrh usnesení a případně důvodovou zprávu. \
+Jednání svolané podle čl. 28/9 stanov se musí konat nejpozději 14 dní od doručení žádosti nebo v pozdějším termínu, který je v žádosti uveden. \
+Pro konferenci platí lhůta 45 dní, pro RR jeden měsíc a pro sjezd svolaný podle čl. 16/3 stanov 75 dní. \
 (7) \
-Důvodová zpráva obsahuje zejména: \
-a) zhodnocení dosavadního stavu, \
-b) rozbor příčin a nedostatků, \
-c) odůvodnění navrhovaných opatření a jejich případný ekonomický nebo jiný dopad, \
-d) informaci o tom, zda byl materiál a návrh projednán jinými orgány a s jakými výsledky. \
+Při svolání jednání online uvede svolavatel v pozvánce dostatečně konkrétním způsobem internetovou adresu, název použitého software či jiné potřebné údaje, jako je například přístupový kód, aby bylo možné se k jednání online připojit nebo sledovat jeho stream. \
+Tyto informace je možné nahradit odkazem, na kterém se umístí název použitého softwaru nejpozději 24 hodin před zahájením jednání a ostatní údaje nejpozději 15 minut před začátkem jednání. \
+Použité technologie musí být běžně dostupné a technologie pro připojení jednotlivých členů musí být zdarma. \
 (8) \
-Předkládané materiály jsou zpracovány tak, aby umožnily účastníkům jednání věc posoudit a přijmout rozhodnutí. \
+Při svolání jednání online pozvánka obsahuje také způsob, zpravidla v podobě odkazu na webovou stránku, jakým se účastníci jednání budou moci dozvědět, jak po ustanovení pracovních orgánů s těmito orgány v průběhu jednání komunikovat. \
+Není-li určeno jinak, probíhá tato komunikace prostřednictvím e-mailu. \
 (9) \
-Návrhy účastníků jednání, které mají být zahrnuty do programu jednání, předkládají navrhovatelé písemnou formou příslušnému orgánu nebo jeho spolupředsedům či předsedovi ve lhůtě, kterou orgán určí. \
+Materiály pro jednání obsahují návrh usnesení, informaci o tom, zda a s jakými výsledky byl materiál a návrh usnesení projednán jinými orgány, a případně důvodovou zprávu. \
 (10) \
-Hlasování per rollam je přípustné pouze v případě, že si příslušný orgán stanoví způsob a podmínky platnosti takového hlasování. \
+Předkládané materiály jsou zpracovány tak, aby umožnily účastníkům jednání věc posoudit a přijmout rozhodnutí. \
 (11) \
-Předsedající zajistí, aby bylo na jednání k dispozici aktuální znění stanov a jednacího řádu strany.
+Návrhy účastníků jednání, které mají být zahrnuty do programu jednání, předkládají navrhovatelé písemnou formou příslušnému orgánu nebo jeho předsedovi ve lhůtě, kterou orgán určí. \
+(12) \
+Předsedající zajistí, aby bylo na jednání k dispozici aktuální znění stanov, jednacího řádu strany a jednacího řádu daného orgánu, je-li takový.

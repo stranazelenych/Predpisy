@@ -1,16 +1,24 @@
-## § 6 – pracovní orgány
+## § 6 – Pracovní orgány
 (1) \
-Při jednání konference, republikové rady či sjezdu SZ nechá nejprve předseda orgánu zvolit pracovní orgány, a to: \
-a) alespoň tříčlenné pracovní předsednictvo, které pověří jednoho svého člena řízením celého nebo části jednání (dále jen předsedající), \
-b) alespoň tříčlennou mandátovou komisi, která - zvolí ze svých řad svého předsedu, oznámí výsledek volby předsedajícímu a ten jej oznámí účastníkům, - ověří platnost mandátů přítomných delegátů konference či sjezdu, resp. členů RR a zjistí, zda je orgán usnášeníschopný; v případě sporných mandátů rozhodne o jejich platnosti; předseda komise pak sdělí výsledek účastníkům jednání, - v průběhu jednání kontroluje usnášeníschopnost orgánu, - v průběhu jednání zajišťuje sčítání hlasů při hlasování. \
-c) alespoň tříčlennou návrhovou komisi, která - zvolí ze svých řad svého předsedu, oznámí výsledek volby předsedajícímu a ten jej oznámí účastníkům, - v průběhu jednání připravuje návrhy usnesení k jednotlivým bodům programu, tyto návrhy předkládá předseda komise orgánu ke schválení, \
-d) a jsou-li na programu jednání volby, pak též alespoň tříčlennou volební komisi, která - zvolí ze svých řad svého předsedu, oznámí výsledek volby předsedajícímu a ten jej oznámí účastníkům, - v případě volby tajným hlasováním zajišťuje rozdávání volebních lístků, dohlíží na řádný průběh voleb; předseda volební komise vyhlašuje výsledky voleb. \
+Na začátku jednání konference, republikové rady či sjezdu, případně v průběhu jednání jiných orgánů, nechá předsedající zvolit pracovní orgány, a to: \
+a) alespoň dvoučlenné pracovní předsednictvo, které pověří jednoho svého člena tím, aby byl po dobu celého jednání nebo jeho části předsedajícím; \
+b) alespoň dvoučlennou mandátovou komisi, která - zvolí ze svých řad svého předsedu, oznámí výsledek volby předsedajícímu, jehož prostřednictvím jej oznámí účastníkům; - ověří platnost mandátů přítomných delegátů konference či sjezdu, respektive členů RR, a zjistí, zda je orgán usnášeníschopný; v případě sporných mandátů rozhodne o jejich platnosti; předseda komise pak sdělí výsledek účastníkům jednání; - v průběhu jednání kontroluje usnášeníschopnost orgánu; v průběhu jednání zajišťuje sčítání hlasů při hlasování, k čemuž může pověřit skrutátory; \
+c) alespoň dvoučlennou návrhovou komisi, která - zvolí ze svých řad svého předsedu a oznámí výsledek volby předsedajícímu, jehož prostřednictvím jej oznámí účastníkům; - v průběhu jednání připravuje návrhy usnesení k jednotlivým bodům programu, rozhoduje o pořadí hlasování jednotlivých návrhů a protinávrhů a tyto návrhy prostřednictvím svého předsedy předkládá orgánu ke schválení; \
+d) a jsou-li na programu jednání volby, pak též alespoň dvoučlennou volební komisi, která - zvolí ze svých řad svého předsedu, oznámí výsledek volby předsedajícímu, jehož prostřednictvím jej oznámí účastníkům; - v případě volby tajným hlasováním zajišťuje vydávání volebních lístků, dohlíží na řádný průběh voleb; předseda volební komise vyhlašuje výsledky voleb. \
+V případě potřeby může orgán rozhodnout o doplnění pracovních orgánů o nové členy. \
 (2) \
+Každý účastník jednání může být členem maximálně dvou pracovních orgánů. \
+Členem volební komise nemůže být kandidát, pokud to není nezbytně nutné, například proto, že všichni účastníci jednání kandidují. \
+(3) \
 Při jednání konference či RR může plénum, pokud je to účelné, pověřit výkonem funkcí pracovních orgánů vždy jednoho z účastníků jednání. \
 Tato výjimka se nemůže uplatnit na volební komisi. \
-(3) \
-Pro volbu pracovních komisí jednání není nezbytné čekat na zprávu mandátové komise. \
 (4) \
+Je-li počet kandidátů do pracovních orgánů shodný s počtem obsazovaných míst a nejsou-li návrhy na jiný počet členů některého orgánu, je možné všechny pracovní orgány, včetně ověřovatele, zvolit v jedné volbě aklamací, případně v jedné volbě na hlasovacím zařízení. \
+Pro volbu pracovních komisí jednání není nezbytné čekat na zprávu mandátové komise. \
+(5) \
 Při jednání orgánů neuvedených v odst. 1 nemusejí být pracovní orgány vytvářeny. \
-Předsedajícím je spolupředseda či předseda příslušného orgánu. \
-Účastníci po zahájení jednání mohou pověřit jednoho z členů výkonem funkce mandátové, volební a návrhové komise.
+Účastníci jednání s hlasem rozhodujícím po jeho zahájení mohou pověřit jednoho či více z účastníků jednání výkonem funkce mandátové, a návrhové komise. \
+(6) \
+Při jednání online pracovní orgány mohou pro vzájemné jednání použít část použitého softwarového nástroje pro neveřejný chat, oddělený hovor, e-mail, telefonní spojení či jiný vhodný nástroj pro okamžitou komunikaci. \
+(7) \
+Při jednání online zástupce každého pracovního orgánu sdělí v souladu s pozvánkou přítomným způsob, jak s tímto orgánem komunikovat.

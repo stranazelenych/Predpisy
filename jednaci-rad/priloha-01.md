@@ -1,2 +1,2 @@
-# Příloha č. 1 – Volebního řádu SZ
+# Příloha č. 1 – Volebního řádu
 [vzor hlasovacího lístku – samostatná příloha, nezařazeno do strojového porovnání]
