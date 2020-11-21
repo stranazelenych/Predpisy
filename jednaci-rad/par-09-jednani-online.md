@@ -1,6 +1,6 @@
 ## § 9 – Jednání online
 (1) \
-Jednání libovolného orgánu s výjimkou sjezdu může být svoláno jako videokonferenční, pokud je to účelné a pokud zároveň před svoláním nepožádaly dvě pětiny členů orgánů o to, aby se nejbližší jednání uskutečnilo fyzicky na jednom místě. \
+Jednání libovolného orgánu může být svoláno jako videokonferenční, pokud je to účelné a pokud zároveň před svoláním nepožádaly dvě pětiny členů orgánů o to, aby se nejbližší jednání uskutečnilo fyzicky na jednom místě. \
 Orgán může stanovit další podmínky, za kterých smí či naopak nesmí jednání být svoláno jako videokonferenční. \
 (2) \
 Pro stanovení toho, zda je daný orgán usnášeníschopný, mandátová komise či předsedající ověří a průběžně sleduje přítomnost jednotlivých členů orgánu. \

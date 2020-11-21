@@ -19,17 +19,20 @@ c) pověřeným členům revizního a výkonného orgánu nejbližší vyšší 
 Jednání svolané podle čl. 28/9 stanov se musí konat nejpozději 14 dní od doručení žádosti nebo v pozdějším termínu, který je v žádosti uveden. \
 Pro konferenci platí lhůta 45 dní, pro RR jeden měsíc a pro sjezd svolaný podle čl. 16/3 stanov 75 dní. \
 (7) \
+Pro jednání svolané za účelem konání základního, městského nebo krajského kola mimořádných primárních voleb se uplatní poloviční lhůta zaokrouhlená nahoru, než jaká vyplývá z tohoto Jednacího řádu. \
+Na program jednání svolaného ve zkrácené lhůtě lze body, které nejsou spojené s konáním některého kola mimořádných primárních voleb, zařadit pouze tehdy pokud s tím souhlasí alespoň ⅔ účastníků s hlasem rozhodujícím. \
+(8) \
 Při svolání jednání online uvede svolavatel v pozvánce dostatečně konkrétním způsobem internetovou adresu, název použitého software či jiné potřebné údaje, jako je například přístupový kód, aby bylo možné se k jednání online připojit nebo sledovat jeho stream. \
 Tyto informace je možné nahradit odkazem, na kterém se umístí název použitého softwaru nejpozději 24 hodin před zahájením jednání a ostatní údaje nejpozději 15 minut před začátkem jednání. \
 Použité technologie musí být běžně dostupné a technologie pro připojení jednotlivých členů musí být zdarma. \
-(8) \
+(9) \
 Při svolání jednání online pozvánka obsahuje také způsob, zpravidla v podobě odkazu na webovou stránku, jakým se účastníci jednání budou moci dozvědět, jak po ustanovení pracovních orgánů s těmito orgány v průběhu jednání komunikovat. \
 Není-li určeno jinak, probíhá tato komunikace prostřednictvím e-mailu. \
-(9) \
-Materiály pro jednání obsahují návrh usnesení, informaci o tom, zda a s jakými výsledky byl materiál a návrh usnesení projednán jinými orgány, a případně důvodovou zprávu. \
 (10) \
-Předkládané materiály jsou zpracovány tak, aby umožnily účastníkům jednání věc posoudit a přijmout rozhodnutí. \
+Materiály pro jednání obsahují návrh usnesení, informaci o tom, zda a s jakými výsledky byl materiál a návrh usnesení projednán jinými orgány, a případně důvodovou zprávu. \
 (11) \
-Návrhy účastníků jednání, které mají být zahrnuty do programu jednání, předkládají navrhovatelé písemnou formou příslušnému orgánu nebo jeho předsedovi ve lhůtě, kterou orgán určí. \
+Předkládané materiály jsou zpracovány tak, aby umožnily účastníkům jednání věc posoudit a přijmout rozhodnutí. \
 (12) \
+Návrhy účastníků jednání, které mají být zahrnuty do programu jednání, předkládají navrhovatelé písemnou formou příslušnému orgánu nebo jeho předsedovi ve lhůtě, kterou orgán určí. \
+(13) \
 Předsedající zajistí, aby bylo na jednání k dispozici aktuální znění stanov, jednacího řádu strany a jednacího řádu daného orgánu, je-li takový.

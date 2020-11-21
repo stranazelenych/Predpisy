@@ -2,7 +2,7 @@
 (1) \
 Krajská konference, která byla svolána s klíčem 1: 1 nebo 1: 2, je usnášeníschopná půl hodiny po zahájení i za nepřítomnosti nadpoloviční většiny svých členů za předpokladu, že byla řádně svolána. \
 V tomto případě však lze hlasovat pouze o bodech, které byly v rozeslaném programu výslovně uvedeny. \
-Poklesne-li počet přítomných pod tři nebo nebo u KK svolané s klíčem 1: 1 pod jednu třetinu nebo u KK svolané s klíčem 1: 2 pod jednu pětinu členů KO, stává se i tato KK neusnášeníschopnou. \
+Poklesne-li počet přítomných pod tři nebo nebo u KK svolané s klíčem 1: 1 pod jednu pětinu členů KO nebo u KK svolané s klíčem 1: 2 pod jednu třetinu zvolených delegátů, stává se i tato KK neusnášeníschopnou. \
 (2) \
 Svolávací dopis na KK rozesílá předseda KO všem členům KO nejpozději jeden měsíc před konáním konference a nejpozději 14 dní před konáním konference, je-li KK svolána s klíčem 1: 1. \
 (3) \

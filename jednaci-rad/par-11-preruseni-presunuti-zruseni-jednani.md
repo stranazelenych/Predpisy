@@ -5,9 +5,10 @@ Tím se rozumí přerušení, které je delší než 2 hodiny, pokud není výsl
 (2) \
 Na základě předchozího souhlasu orgánu, nebo je-li to upraveno v jednacím řádu daného orgánu, může předsedající přerušit jednání, stane-li se orgán neusnášeníschopným a dosud nebyly projednány všechny body schváleného programu. \
 (3) \
-Jednání je možno přerušit buď na dobu určitou nebo na dobu neurčitou. \
+Je-li jednání orgánu přerušeno na dobu neurčitou, datum a čas jeho pokračování se oznámí v souladu s § 3/3 a § 3/5 alespoň 5 dní přede dnem pokračování jednání; výkonné a revizní orgány si mohou v odůvodněných případech stanovit kratší lhůtu. \
 (4) \
-Je-li jednání orgánu přerušeno na dobu neurčitou, musí být jeho pokračování oznámeno pozvánkou alespoň 5 dní předem; výkonné a revizní orgány si mohou stanovit kratší lhůtu. \
+Je-li jednání orgánu přerušeno na dobu určitou, datum a čas jeho pokračování se oznámí v souladu s § 3/3 a § 3/5 nejpozději 5 dní přede dnem pokračování jednání. \
+Pokud bylo jednání přerušeno na kratší dobu, oznámí se výše uvedené bezprostředně po jeho skončení. \
 (5) \
 Celková doba, po kterou může být jednání přerušeno, nesmí překročit 75 dní. \
 Uplynutím této doby se jednání považuje za ukončené. \
