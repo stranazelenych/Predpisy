@@ -19,10 +19,10 @@ Při jednání online u hlasování, u kterých je to účelné nebo pokud o to 
 V případě plenárních orgánů platí, že hlasujícími v takovém hlasováním jsou delegáti daného plenárního orgánu. \
 (6) \
 Předsedající se může spokojit s konstatováním, že se pro návrh vyslovila optická většina. \
-Pro jednání online se v takovém případě obvykle použije odst. 7. To neplatí pro volby s výjimkou volby pracovních orgánů dle § 20/1. \
+Pro jednání online se v takovém případě obvykle použije odst. 7. To neplatí pro volby s výjimkou volby pracovních orgánů dle § 19/1. \
 Pokud kterýkoli účastník nesouhlasí s určením výsledku optickou většinou, musí být hlasy přepočítány. \
 (7) \
-Při jednoduchých návrzích nebo při volbě pracovních orgánů dle § 20/1 při jednání online, se předsedající může dotázat, nemá-li nikdo námitek proti zvolenému postupu. \
+Při jednoduchých návrzích nebo při volbě pracovních orgánů dle § 19/1 při jednání online, se předsedající může dotázat, nemá-li nikdo námitek proti zvolenému postupu. \
 Taková námitka může být při online jednání vyjádřena i v chatu. \
 Pokud námitek není, je vysloven s postupem konsenzus; podle povahy věci to předsedající může nechat uvést v zápisu. \
 Pokud je námitka vznesena, nechá o ní předsedající hlasovat. \

@@ -9,7 +9,7 @@ Pozvánka obsahuje čas, odhadovanou dobu jednání, návrh programu jednání a
 Z předmětu či označení zprávy, jejíž součástí je pozvánka, musí být jasně patrné, že zpráva pozvánku obsahuje. \
 Pokud není určeno jinak, pozvánka a materiály, které jsou podkladem pro jednání orgánu, se rozesílají nejméně pět dní před jednáním. \
 (4) \
-V naléhavých případech, nebo pokud to z objektivních důvodů nebylo možné dříve (například usnesení přijaté méně než 5 dní před konáním jednání), lze materiály k projednání předložit i po lhůtách uvedených v § 3/3, § 14/3, § 15/1 a § 16/2. \
+V naléhavých případech, nebo pokud to z objektivních důvodů nebylo možné dříve (například usnesení přijaté méně než 5 dní před konáním jednání), lze materiály k projednání předložit i po lhůtách uvedených v § 3/3, § 13/3, § 14/1 a § 15/2. \
 (5) \
 Svolavatel jednání je povinen rozeslat pozvánku a svolávací dopis na jednání: \
 a) všem členům příslušné organizační jednotky nebo všem členům strany v případě orgánu republikové úrovně; \
@@ -22,7 +22,7 @@ Pro konferenci platí lhůta 45 dní, pro RR jeden měsíc a pro sjezd svolaný 
 Pro jednání svolané za účelem konání základního, městského nebo krajského kola mimořádných primárních voleb se uplatní poloviční lhůta zaokrouhlená nahoru, než jaká vyplývá z tohoto Jednacího řádu. \
 Na program jednání svolaného ve zkrácené lhůtě lze body, které nejsou spojené s konáním některého kola mimořádných primárních voleb, zařadit pouze tehdy pokud s tím souhlasí alespoň ⅔ účastníků s hlasem rozhodujícím. \
 (8) \
-Při svolání jednání online uvede svolavatel v pozvánce dostatečně konkrétním způsobem internetovou adresu, název použitého software či jiné potřebné údaje, jako je například přístupový kód, aby bylo možné se k jednání online připojit nebo sledovat jeho stream. \
+Při svolání jednání online uvede svolavatel v pozvánce dostatečně konkrétním způsobem internetovou adresu, název použitého software či jiné potřebné údaje, jako je například přístupový kód, aby bylo možné se k jednání online připojit nebo sledovat jeho přenos. \
 Tyto informace je možné nahradit odkazem, na kterém se umístí název použitého softwaru nejpozději 24 hodin před zahájením jednání a ostatní údaje nejpozději 15 minut před začátkem jednání. \
 Použité technologie musí být běžně dostupné a technologie pro připojení jednotlivých členů musí být zdarma. \
 (9) \

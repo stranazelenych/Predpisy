@@ -1,4 +1,4 @@
-## § 17 – Zvláštní ustanovení pro Předsednictvo Strany zelených
+## § 16 – Zvláštní ustanovení pro Předsednictvo Strany zelených
 (1) \
 Materiály pro jednání se umístí na intranet. \
 PSZ může projednat i materiál, který je předložen v kratší lhůtě než v § 3/3, pokud s tím vysloví souhlas většina všech členů PSZ. \
@@ -10,4 +10,4 @@ V případě hlasování per rollam s lhůtou kratší než 24 hodin musí být 
 Usnesení přijatá per rollam PSZ ověří na svém nejbližším jednání, do jehož zápisu je zahrne. \
 Pro přijetí návrhu vždy postačuje nadpoloviční většina členů PSZ. \
 (3) \
-PSZ si může schválit jednací řád, kterým nahradí některá nebo všechna ustanovení § 17.
+PSZ si může schválit jednací řád, kterým nahradí některá nebo všechna ustanovení § 16.

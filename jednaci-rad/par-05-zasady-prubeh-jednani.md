@@ -22,7 +22,7 @@ Připomínky, jejichž obsah vyžaduje prošetření nebo jiné opatření nebo 
 Pokud vyjádří tazatel s vyřízením svého dotazu nespokojenost, poznamená se to na jeho žádost do zápisu. \
 Orgán může k dotazu a odpovědi zaujmout stanovisko usnesením. \
 (9) \
-V případě, že si jednající orgán neodhlasuje při zahájení nebo v průběhu jednání opak, je možné jednání nebo jeho část streamovat veřejnosti a pořizovat a zpřístupňovat z něj záznam. \
+Jednání nebo jeho část lze přenášet stranické i nestranické veřejnosti a pořizovat a zpřístupňovat z něj záznam, pokud si jednající orgán neodhlasuje opak, přičemž o takovémto procedurálním návrhu lze hlasovat kdykoliv v průběhu jednání. \
 V takovém případě je nutné na tuto skutečnost upozornit v pozvánce, u vstupu do místnosti či ve zpřístupněném zápisu při online jednání a při zahájení jednání. \
 (10) \
 Účastník konference a sjezdu prokazuje své členství a oprávněnost k účasti na jednání zápisem o volbě delegátů své ZO. \

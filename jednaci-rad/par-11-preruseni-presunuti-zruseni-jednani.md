@@ -13,7 +13,7 @@ Pokud bylo jednání přerušeno na kratší dobu, oznámí se výše uvedené b
 Celková doba, po kterou může být jednání přerušeno, nesmí překročit 75 dní. \
 Uplynutím této doby se jednání považuje za ukončené. \
 (6) \
-V případě přerušení sjezdu se použijí lhůty uvedené v § 15/1 zkrácené na polovinu. \
+V případě přerušení sjezdu se použijí lhůty uvedené v § 14/1 zkrácené na polovinu. \
 (7) \
 Před uplynutím lhůty pro rozeslání pozvánky může s výjimkou sjezdu svolavatel jednání orgánu zrušit, jsou-li k tomu závažné důvody. \
 (8) \

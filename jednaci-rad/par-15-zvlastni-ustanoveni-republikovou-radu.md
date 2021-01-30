@@ -1,4 +1,4 @@
-## § 16 – Zvláštní ustanovení pro Republikovou radu
+## § 15 – Zvláštní ustanovení pro Republikovou radu
 (1) \
 Jednání RR musí být svoláno alespoň 21 dní předem. \
 V případě, že není možné z politických důvodů snést odklad (například schválení koaliční smlouvy, schválení kandidátů pro mimořádné volby a podobně) lze tuto lhůtu zkrátit na 5 dní. \

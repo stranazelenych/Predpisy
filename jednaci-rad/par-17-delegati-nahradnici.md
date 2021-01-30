@@ -1,4 +1,4 @@
-## § 18 – Delegáti a náhradníci
+## § 17 – Delegáti a náhradníci
 (1) \
 Rada příslušné organizační jednotky, respektive PSZ, stanoví klíč pro volbu delegátů nejpozději v den svolání MK, KK nebo sjezdu tak, že každé ZO připadne jeden delegát na určitý započatý počet jejích členů. \
 Klíč se definuje číselným poměrem, tedy např. jako 1: 8 (jeden delegát za každých započatých osm členů ZO). \
@@ -6,7 +6,7 @@ Klíč se definuje číselným poměrem, tedy např. jako 1: 8 (jeden delegát z
 ZO není povinna delegáty zvolit. \
 V takovém případě je ale předseda ZO povinen předložit radě příslušné vyšší organizační jednotky usnesení o rozhodnutí ZO delegáty nevolit. \
 (3) \
-Při volbě delegátů se početní stav dané ZO, z něhož se podle klíče určuje počet delegátů, sníží o počet členů dané ZO, kteří se MK, KK či sjezdu účastní podle čl. 14/6/b,c stanov v případě MK, podle čl. 15/5b,c,d,e stanov v případě KK a podle čl. 16/5/a/ii, iii v případě sjezdu. \
+Při volbě delegátů se početní stav dané ZO, z něhož se podle klíče určuje počet delegátů, sníží o počet členů dané ZO, kteří se MK, KK či sjezdu účastní podle čl. 14/5/b,c stanov v případě MK, podle čl. 15/5b,c,d,e stanov v případě KK a podle čl. 16/5/a/2,3 v případě sjezdu. \
 (4) \
 Rozhodným dnem pro stanovení počtu delegátů konference dle stanoveného klíče je den svolání konference. \
 Rozhodným dnem pro stanovení počtu delegátů sjezdu dle stanoveného klíče je kalendářní den 270 dní před zahájením sjezdu. \

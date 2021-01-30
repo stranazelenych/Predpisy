@@ -1,4 +1,4 @@
-## § 19 – Ustanovení doplňující
+## § 18 – Ustanovení doplňující
 (1) \
 Pozbude-li někdo během jednání orgánu svůj mandát v důsledku odstoupení z funkce nebo odvolání z ní, platí jeho mandát až do konce jednání. \
 (2) \

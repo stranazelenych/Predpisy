@@ -1,4 +1,4 @@
-## § 25 – Volba jedním přenosným hlasem
+## § 24 – Volba jedním přenosným hlasem
 (1) \
 Volbu jedním přenosným hlasem lze použít při volbě jednoho nebo více mandátů. \
 (2) \

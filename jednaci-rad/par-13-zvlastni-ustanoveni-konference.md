@@ -1,4 +1,4 @@
-## § 14 – Zvláštní ustanovení pro konference
+## § 13 – Zvláštní ustanovení pro konference
 (1) \
 Krajská konference, která byla svolána s klíčem 1: 1 nebo 1: 2, je usnášeníschopná půl hodiny po zahájení i za nepřítomnosti nadpoloviční většiny svých členů za předpokladu, že byla řádně svolána. \
 V tomto případě však lze hlasovat pouze o bodech, které byly v rozeslaném programu výslovně uvedeny. \
