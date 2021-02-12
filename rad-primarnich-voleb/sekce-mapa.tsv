@@ -1,0 +1,23 @@
+# Mapa paragrafů/článků napříč verzemi (— = v té epoše neexistuje).
+#   e1 2021-02-13; e2 2022-06-26 .. 2023-11-26 (vložen § 18 Volební štáb)
+slug	e1	e2
+vseobecna-ustanoveni	1	1
+kandidati-nominace	2	2
+vyhlaseni-primarnich-voleb	3	3
+prubeh-primarnich-voleb	4	4
+radny-rezim	5	5
+zrychleny-rezim	6	6
+expresni-rezim	7	7
+zakladni-kolo	8	8
+krajske-kolo	9	9
+republikove-kolo	10	10
+prubeh-volby	11	11
+zmena-kandidatni-listiny	12	12
+obecni-zastupitelstva	13	13
+poslanecka-snemovna	14	14
+evropsky-parlament	15	15
+senat	16	16
+predcasne-doplnovaci-volby	17	17
+volebni-stab	—	18
+vyhodnoceni-voleb	18	19
+prechodna-zaverecna-ustanoveni	19	20
