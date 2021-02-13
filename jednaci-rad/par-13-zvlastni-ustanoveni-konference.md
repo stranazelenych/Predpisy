@@ -4,7 +4,7 @@ Krajská konference, která byla svolána s klíčem 1: 1 nebo 1: 2, je usnáše
 V tomto případě však lze hlasovat pouze o bodech, které byly v rozeslaném programu výslovně uvedeny. \
 Poklesne-li počet přítomných pod tři nebo nebo u KK svolané s klíčem 1: 1 pod jednu pětinu členů KO nebo u KK svolané s klíčem 1: 2 pod jednu třetinu zvolených delegátů, stává se i tato KK neusnášeníschopnou. \
 (2) \
-Svolávací dopis na KK rozesílá předseda KO všem členům KO nejpozději jeden měsíc před konáním konference a nejpozději 14 dní před konáním konference, je-li KK svolána s klíčem 1: 1. \
+Svolávací dopis na konferenci rozesílá předseda KO či MO všem členům KO či MO nejpozději 2 týdny před konáním konference a nejpozději 1 týden před konáním konference, je-li konference svolána s klíčem 1: 1. \
 (3) \
 Pozvánku a materiály podle navrženého programu rozesílá předseda KO všem jejím členům nejpozději 7 dní před konáním konference. \
 (4) \

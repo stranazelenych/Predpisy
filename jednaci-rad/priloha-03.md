@@ -1,5 +1,6 @@
 # Příloha č. 3 – Volebního řádu
-#### Postup sčítání hlasů jedním přenosným hlasem ve volbě podle § 24/6: Pořadí volených mandátů se určí podle následujících principů: předseda voleného orgánu je první v pořadí.
+(3) \
+Postup sčítání hlasů jedním přenosným hlasem ve volbě podle § 24/6: Pořadí volených mandátů se určí podle následujících principů: předseda voleného orgánu je první v pořadí. \
 Pořadí mezi místopředsedy je stejné jako pořadí, ve kterém zastupují předsedu. \
 Členové orgánu bez funkce v orgánu jsou poslední v pořadí. \
 Mandáty, se kterými je spojená stejná funkce v orgánu, mají stejné pořadí. \

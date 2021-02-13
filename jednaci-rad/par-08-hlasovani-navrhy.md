@@ -6,7 +6,7 @@ Jinak nemůže být zvolen, případně pověřen. \
 Volbu delegáta na KK nebo na sjezd nemohou ti, kteří ho volí, jakkoli podmiňovat. \
 Zejména nesmějí určovat způsob, jak má na KK nebo na sjezdu hlasovat nebo volit. \
 (3) \
-Hlasování je veřejné a předsedající při něm dodržuje následující pořadí otázek: "Kdo je pro?" "Kdo je proti?" "Kdo se zdržuje hlasování?" Tajné hlasování je možné jen tehdy, rozhodne-li o tom jednající orgán na návrh kteréhokoli účastníka jednání. \
+Hlasování je veřejné a předsedající při něm dodržuje následující pořadí otázek "Kdo je pro?" "Kdo je proti?" "Kdo se zdržuje hlasování?" Tajné hlasování je možné jen tehdy, rozhodne-li o tom jednající orgán na návrh kteréhokoli účastníka jednání. \
 Pokud by důsledkem hlasovaného usnesení došlo k převodu majetku nebo peněžitému plnění, není tajné hlasování přípustné. \
 Návrh na tajné hlasování předkladatel návrhu zdůvodní. \
 (4) \
