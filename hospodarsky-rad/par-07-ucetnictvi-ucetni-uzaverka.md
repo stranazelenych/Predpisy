@@ -14,7 +14,7 @@ Nestanoví-li PSZ jinak, jsou KO, MO, ZO povinny jednou ročně spolu se zprávo
 RKO může nařídit MO a ZO zasílat kopie zprávy o hospodaření a kopie účetních dokladů krajské organizaci. \
 (5) \
 Zpráva o hospodaření KO, MO, ZO se zasílá nejpozději do 31. 1. do HK. \
-V případě KO je nedílnou součástí zprávy o hospodaření revizní zpráva vypracovaná krajskou revizní komisí. \
+V případě KO je nedílnou součástí zprávy o hospodaření revizní zpráva vypracovaná krajskou revizní komisí, nebo informace, že se KRK v dané věci neusnesla. \
 (6) \
 Zpráva o hospodaření SZ se předkládá k vyjádření RR nejpozději do 30. 6. Nedílnou součástí zprávy o hospodaření SZ je revizní zpráva vypracovaná Finanční kontrolní komisí SZ (FKK). \
 (7) \

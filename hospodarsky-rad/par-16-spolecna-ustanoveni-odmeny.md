@@ -1,4 +1,4 @@
-## § 17 – Společná ustanovení k odměnám za činnost
+## § 16 – Společná ustanovení k odměnám za činnost
 (1) \
 Odměna je předmětem odvodů na sociální a zdravotní pojištění a daně z příjmů, nenáleží však k ní žádné příplatky či požitky za práci přesčas, v noci, za ztížených pracovních podmínek a obdobné. \
 (2) \

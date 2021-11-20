@@ -1,6 +1,6 @@
 ## § 6 – Rozdělování státních příspěvků získaných při volbách
 (1) \
-Minimálně 80 % finančních prostředků získaných SZ za mandáty v zastupitelstvu kraje náleží příslušné KO. \
+Minimálně 70 % finančních prostředků získaných SZ za mandáty v zastupitelstvu kraje náleží příslušné KO. \
 (2) \
 Minimálně 20 % finančních prostředků získaných za mandáty v Senátu náleží krajské organizaci kraje, v němž byl mandát získán. \
 Nachází-li se volební obvod na území dvou a více krajů, náleží krajským organizacím poměrná část prostředků podle počtu hlasů odevzdaných ve prospěch získání mandátu v daném kraji. \
