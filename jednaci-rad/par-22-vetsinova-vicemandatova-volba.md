@@ -1,4 +1,4 @@
-## § 23 – Většinová vícemandátová volba
+## § 22 – Většinová vícemandátová volba
 (1) \
 V prvním a druhém kole jsou zvoleni ti kandidáti, kteří získají nadpoloviční většinu platných odevzdaných hlasů. \
 (2) \
