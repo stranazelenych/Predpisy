@@ -26,7 +26,7 @@ Rozhodným dnem pro stanovení počtu delegátů sjezdu dle stanoveného klíče
 Členové ZO, jejichž členství v SZ vzniklo nebo bylo obnoveno po rozhodném dni, se do počtu členů ZO nezapočítají, mohou však být zvoleni za delegáty. \
 Pokud člen po rozhodném dni přestoupil do jiné ZO, započítává se do počtu členů ZO, jejímž byl členem v den rozeslání klíče pro volbu delegátů sjezdu. \
 V případě sjezdu se do počtu členů ZO nezapočítají rovněž osoby, jejichž členství zaniklo v době od rozhodného dne do dne svolání sjezdu. \
-ZO založená po rozhodném dni pro stanovení počtu delegátů konference či sjezdu může zvolit jednoho delegáta s hlasem poradním. \
+ZO založená po rozhodném dni pro stanovení počtu delegátů konference či sjezdu může zvolit jednoho delegáta s hlasem poradním s výjimkou ZO vzniklé sloučením stávajících ZO, která může zvolit řádné delegáty, kdy se k tomuto účelu do jejího počtu členů započítají ti její členové, kteří byli k rozhodnému dni členové těch ZO, ze kterých vznikla. \
 (6) \
 U zvolených delegátů sjezdu nezaniká při přestupu do jiné ZO mandát stejně jako u zvolených delegátů KK, pokud zůstávají členy dané KO. \
 (7) \
