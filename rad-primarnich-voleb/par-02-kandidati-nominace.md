@@ -4,8 +4,11 @@ Kandidáti musí splňovat zákonné předpoklady pro pasivní volební právo k
 (2) \
 Nominovat kandidáty mohou členové a příznivci SZ, výkonné orgány, do jejichž působnosti spadá daný volební obvod, a odborné sekce. \
 (3) \
-Součástí nominace musí být všechny údaje, jež pro kandidátní listinu vyžaduje zákon. \
-Kandidát podepíše nejpozději před zahájením volby v závěrečném kole primárních voleb závazek, že se bude řídit příslušným etickým kodexem, a prohlášení kandidáta o souhlasu s kandidaturou dle příslušného zákona. \
+Nominovaní musí s kandidaturou souhlasit, čímž zároveň vyslovují závazek, že se v případě zvolení budou řídit Etickým kodexem SZ. \
+Kandidáti jsou povinni dodat údaje pro kandidátní listinu a podepsat prohlášení kandidáta o souhlasu s kandidaturou dle příslušného zákona. \
+Kandidáti, kteří nejsou členy SZ a jsou v první pětině kandidátní listiny nebo kandidují na senátora nebo prezidenta, musí zároveň závazek, že se budou řídit Etickým kodexem, i podepsat. \
+Výkonné nebo plenární orgány, na jejichž úrovni se volby konají, mohou požadovat podepsání tohoto závazku i po kandidátech, kteří nejsou členy SZ a jsou umístěni na kandidátní listině níže. \
+Nesplnění těchto nároků může být důvodem pro vyškrtnutí z kandidátní listiny. \
 (4) \
 V případě, že je součástí vyhlášení primárních voleb informace o tom, že se zvažuje více variant dle § 3/3/b, kandidát může oznámit, že se uchází o kandidaturu pouze v případě některé varianty. \
 Pokud následně tato varianta nenastane, kandidát je vyřazen a v pořadí nahrazen ostatními kandidáty nebo náhradníky. \

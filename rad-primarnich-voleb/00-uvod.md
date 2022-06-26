@@ -1,2 +1,2 @@
-# Řád primárních voleb Strany zelených
-Tento řád schválila Republiková rada Strany zelených dne 13.2.2021.
+# Řád primárních voleb a organizace volební kampaně Strany zelených
+Tento řád schválila Republiková rada Strany zelených dne 26. 6. 2022.
