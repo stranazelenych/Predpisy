@@ -1,4 +1,4 @@
-# Příloha č. 3 – Směrnice pro sestavování rozpočtů a kontroling č. 1/2010
+# Příloha č. 3 – Směrnice pro sestavování rozpočtů a kontroling
 - 1 Příjmy od ZO
 - 2 Příjmy od KO
 - 3 Příjmy od SZ

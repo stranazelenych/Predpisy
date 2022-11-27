@@ -1,19 +1,19 @@
 ## § 10 – Schvalování rozpočtu
 (1) \
-Běžný rozpočet navrhuje: \
-a) rozpočet SZ Předsednictvo SZ; \
-b) rozpočet KO Rada KO; \
-c) rozpočet MO Rada MO; \
-d) rozpočet ZO Rada ZO nebo předseda ZO. \
+Běžný rozpočet: \
+a) SZ navrhuje PSZ; \
+b) KO navrhuje RKO; \
+c) MO navrhuje RMO a \
+d) ZO navrhuje RZO nebo předseda ZO. \
 (2) \
-Běžný rozpočet schvaluje v termínech dle Hospodářského řádu SZ: \
-a) rozpočet SZ Republiková rada SZ; \
-b) rozpočet KO krajská konference; \
-c) rozpočet MO městská konference; \
-d) rozpočet ZO členská schůze. \
+V termínech dle Hospodářského řádu SZ běžný rozpočet: \
+a) SZ schvaluje RR; \
+b) KO schvaluje KK; \
+c) MO schvaluje MK a \
+d) ZO schvaluje členská schůze. \
 (3) \
-Speciální rozpočet navrhuje správce rozpočtu a schvaluje příslušný orgán: \
-a) na úrovni SZ schvaluje rozpočet Předsednictvo SZ; \
-b) na úrovni KO schvaluje rozpočet Rada KO; \
-c) na úrovni MO schvaluje rozpočet Rada MO; \
-d) na úrovni ZO schvaluje rozpočet Rada ZO nebo v případě neexistence Rady ZO členská schůze ZO.
+Speciální rozpočet navrhuje správce rozpočtu a schvaluje příslušný orgán takto: \
+a) na úrovni SZ schvaluje rozpočet PSZ; \
+b) na úrovni KO schvaluje rozpočet RKO; \
+c) na úrovni MO schvaluje rozpočet RMO a \
+d) na úrovni ZO schvaluje rozpočet RZO nebo v případě neexistence RZO členská schůze ZO.

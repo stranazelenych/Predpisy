@@ -1,5 +1,5 @@
-# Příloha č. 1 – Směrnice pro sestavování rozpočtů a kontroling č. 1/2010
-- ROZPOČET VÝNOSŮ od.... do....
+# Příloha č. 1 – Směrnice pro sestavování rozpočtů a kontroling
+- ROZPOČET VÝNOSŮ od...... do......
 - Položka Částka v tis. Kč Popis
 - 1 Výnosy za poslanecké mandáty
 - 2 Výnosy za senátorské mandáty
@@ -12,7 +12,7 @@
 - 9 Přijaté dary
 - 10 Členské příspěvky
 - V VÝNOSY CELKEM
-- ROZPOČET NÁKLADŮ od.... do....
+- ROZPOČET NÁKLADŮ od...... do......
 - Položka Částka v tis. Kč Popis
 - 1 Rozpočet pod přímou kontrolou hlavní kanceláře
 - 1.1 Spotřeba materiálu
@@ -48,29 +48,17 @@
 - 4 Ostatní rozpočty - mimo kontrolu hlavní kanceláře
 - 4.1 Sjezd
 - 4.2 Programová konference
-- 5 Rozpočty krajských organizací - mimo kontrolu hlavní kanceláře
-- 5.1 Podíl členských příspěvků
-- 5.2 Základní příspěvek kraji
-- 5.3 Dodatečný příspěvek kraji dle klíče
-- 5.4 Příspěvek kraji za zvoleného člena Senátu PČR
-- 5.5 Příspěvek kraji za zvoleného člena PS PČR
-- 5.6 Příspěvek kraji za finanční zisk z voleb do EP
-- 5.7 Příspěvek kraji za zvoleného člena krajského zastupitelstva
+- 4.3 Rozpočty krajských organizací - mimo kontrolu hlavní kanceláře
+- 4.4 Podíl členských příspěvků
+- 4.5 Základní příspěvek kraji
+- 4.6 Dodatečný příspěvek kraji dle klíče
+- 4.7 Příspěvek kraji za zvoleného člena Senátu PČR
+- 4.8 Příspěvek kraji za zvoleného člena PS PČR
+- 4.9 Příspěvek kraji za finanční zisk z voleb do EP
+- 4.10 Příspěvek kraji za zvoleného člena krajského zastupitelstva
 - N NÁKLADY CELKEM
-- ROZPOČET VÝSLEDKU HOSPODAŘENÍ od.... do....
-- Položka Částka v tis. Kč
+- ROZPOČET VÝSLEDKU HOSPODAŘENÍ od...... do......
+- Položka Částka v tis. Kč Popis
 - 1 Výnosy celkem
 - 2 Náklady celkem
 - VH VÝSLEDEK HOSPODAŘENÍ ZA OBDOBÍ
-- ROZPOČET PENĚŽNÍCH TOKŮ od.... do....
-- Položka Částka v tis. Kč
-- 1 Centrální bankovní účet - počáteční stav
-- 2 Výsledek hospodaření (převzato z P/L)
-- 3 ÚPRAVY O NEPENĚŽNÍ OPERACE
-- 4 ÚPRAVY O PENĚŽNÍ OPERACE
-- 5 POHLEDÁVKY, ZÁVAZKY - KRAJSKÉ ORGANIZACE
-- 6 POHLEDÁVKY, ZÁVAZKY - OSTATNÍ
-- 6.1 Pohledávky minulých období
-- 6.2 Závazky minulých období
-- CF Čistý peněžní tok za období
-- CBU Centrální bankovní účet - konečný stav

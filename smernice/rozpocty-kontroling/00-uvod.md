@@ -1,2 +1,2 @@
 # Směrnice pro sestavování rozpočtů a kontroling
-č. 1/2010 ze dne 6. 1. 2010
+Směrnice pro sestavování rozpočtů a kontroling ve znění schváleném RR dne 27. 11. 2022.

@@ -5,23 +5,23 @@ Správce rozpočtu kontroluje dodržování pravidel čerpání rozpočtu. \
 (2) \
 Správce rozpočtu musí mít uzavřenu Dohodu o svěření hodnot. \
 (3) \
-Správcem rozpočtu SZ je předseda SZ a člen PSZ pověřený Předsednictvem SZ. \
+Správcem rozpočtu SZ je předseda SZ a člen PSZ pověřený PSZ. \
 (4) \
-Správcem rozpočtu KO je pokladník nebo člen Rady KO pověřený Radou KO. \
+Správcem rozpočtu KO je pokladník nebo člen RKO pověřený RKO. \
 (5) \
-Správcem rozpočtu MO je pokladník nebo člen Rady MO pověřený Radou MO. \
+Správcem rozpočtu MO je pokladník nebo člen RMO pověřený RMO. \
 (6) \
 Správcem rozpočtu ZO je předseda ZO. \
-Do zvolení předsedy osoba pověřená Radou ZO. \
+Do zvolení předsedy osoba pověřená RZO. \
 (7) \
-Správce rozpočtu jedná na základě pokynů: \
-a) správce rozpočtu SZ jedná na základě pokynů Předsednictva SZ; \
-b) správce rozpočtu KO jedná na základě pokynů Rady KO; \
-c) správce rozpočtu MO jedná na základě pokynů Rady MO; \
-d) správce rozpočtu ZO jedná na základě pokynů Rady ZO nebo členské schůze ZO. \
+Správce rozpočtu: \
+a) SZ jedná na základě pokynů PSZ; \
+b) KO jedná na základě pokynů RKO; \
+c) MO jedná na základě pokynů RMO a \
+d) ZO jedná na základě pokynů RZO nebo členské schůze ZO. \
 (8) \
-Správce rozpočtu odpovídá za plnění rozpočtu takto: \
-a) správce rozpočtu SZ se odpovídá Předsednictvu SZ; \
-b) správce rozpočtu KO se odpovídá Radě KO; \
-c) správce rozpočtu MO se odpovídá Radě MO; \
-d) správce rozpočtu ZO se odpovídá členské schůzi ZO.
+Za plnění rozpočtu se správce rozpočtu: \
+a) SZ odpovídá PSZ; \
+b) KO odpovídá RKO; \
+c) MO odpovídá RMO a \
+d) ZO odpovídá členské schůzi ZO.

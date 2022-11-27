@@ -1,16 +1,16 @@
 ## § 2 – Druhy rozpočtů
 (1) \
 Dle účelu se rozlišuje: \
-a) Běžný rozpočet; \
-b) Speciální rozpočet. \
+a) běžný rozpočet nebo \
+b) speciální rozpočet. \
 (2) \
 Organizační jednotky sestavují tyto běžné rozpočty: \
-a) Rozpočet SZ; \
-b) Rozpočet KO; \
-c) Rozpočet MO; \
-d) Rozpočet ZO. \
+a) rozpočet SZ; \
+b) rozpočet KO; \
+c) rozpočet MO nebo \
+d) rozpočet ZO. \
 (3) \
 Speciální rozpočty se dělí na: \
-a) Volební rozpočet; \
-b) Rozpočet stranického orgánu; \
-c) Ostatní rozpočet.
+a) volební rozpočet; \
+b) rozpočet stranického orgánu nebo \
+c) ostatní rozpočet.

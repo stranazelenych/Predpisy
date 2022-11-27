@@ -1,10 +1,10 @@
 ## § 13 – Informační povinnost
 (1) \
 Organizační jednotky jsou povinny zasílat schválený rozpočet do 15 dnů od schválení vyšší organizační jednotce takto: \
-a) předseda ZO, předseda MO zasílá schválený rozpočet předsedovi KO, správci rozpočtu KO a manažerovi KO; \
+a) předseda ZO, předseda MO zasílá schválený rozpočet předsedovi KO, správci rozpočtu KO a manažerovi KO a \
 b) předseda KO zasílá schválený rozpočet předsedovi SZ, správci rozpočtu SZ a hlavnímu manažerovi SZ. \
 (2) \
-Organizační jednotky jsou povinny zaslat do 15 dnů všechny změny v rozpočtu vyšší organizační jednotce obdobně jako v § 13 odst. 1 písm a) - b). \
+Organizační jednotky jsou povinny zaslat do 15 dnů všechny změny v rozpočtu vyšší organizační jednotce obdobně jako v odst. 1. \
 (3) \
 ZO, MO a KO jsou povinny na vyžádání předložit svůj rozpočet a jeho plnění správci rozpočtu SZ nebo hlavnímu manažerovi SZ. \
 (4) \
