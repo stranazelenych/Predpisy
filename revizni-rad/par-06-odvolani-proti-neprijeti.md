@@ -1,9 +1,7 @@
-## § 6 – Postup při projednávání odvolání uchazečky/uchazeče proti nepřijetí do SZ
+## § 6 – Postup při projednávání odvolání uchazeče o členství ve SZ proti nepřijetí do SZ
 (1) \
-O včas podaném odvolání uchazečky/uchazeče proti rozhodnutí členské schůze o jejím/jeho nepřijetí do SZ podle čl. 4 odst. 6 Stanov SZ vyrozumí KRK danou ZO a ÚRK. \
-Včas podané odvolání KRK projedná, a pokud mu vyhoví, pověří RKO podle čl. 4 odst. 6 Stanov SZ. \
-Opožděné odvolání KRK odmítne a věcně se jím nezabývá. \
+Odvolá-li se uchazeč o členství ve SZ proti rozhodnutí o nepřijetí dle čl. 4 odst. 9 Stanov SZ, ÚRK nejprve posoudí, zda bylo odvolání podáno včas a pak posoudí, zda při zpracování a posouzení přihlášky nebyly porušeny vnitřní předpisy SZ zejména s ohledem na čl. 2, 3 a 6 Stanov SZ. \
 (2) \
-Proti rozhodnutí členské schůze ZO určené radou KO, kterým uchazečku/uchazeče do SZ přijala, je přípustná námitka, která se projedná podle čl. 4 odst. 5 Stanov SZ a § 5. \
-(3) \
-Nerozhodne-li KRK o odvolání proti nepřijetí do 2 měsíců od jeho obdržení, neurčí-li RKO jinou ZO do 2 měsíců od obdržení pověření KRK nebo nerozhodne-li členská schůze určené ZO do 3 měsíců od rozhodnutí RKO, má uchazečka/uchazeč právo podat novou přihlášku u kterékoliv ZO, kterou si sama/sám zvolí.
+Vyhoví-li ÚRK odvolání uchazeče o členství ve SZ, rozhodnutí PSZ o nepřijetí uchazeče zruší a vrátí PSZ k novému projednání. \
+Shledá-li ÚRK námitku nedůvodnou, zamítne ji a odmítnutí uchazeče o členství ve SZ potvrdí. \
+Proti rozhodnutí ÚRK dle tohoto odstavce lze podat odvolání k ÚRK.
