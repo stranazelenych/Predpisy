@@ -1,4 +1,4 @@
-## § 2 – účel ZOÚ a jeho rozsah
+## § 2 – Účel ZOÚ a jeho rozsah
 (1) \
 Tato směrnice upravuje v souladu se zákonem o OOÚ povinnosti SZ vůči subjektům údajů, práva subjektů údajů a povinnosti a oprávnění zpracovatelů a dalších osob při ZOÚ. \
 (2) \

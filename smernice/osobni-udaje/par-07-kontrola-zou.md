@@ -1,4 +1,4 @@
-## § 7 – kontrola ZOÚ
+## § 7 – Kontrola ZOÚ
 (1) \
 ZOÚ kontrolují revizní orgány. \
 Činí tak podle plánu činnosti, z podnětu člena SZ nebo i z vlastní iniciativy. \
