@@ -18,7 +18,7 @@ Pokud počet hlasů pro žádného z kandidátů nepřesáhne kvótu, je kandid�
 Jeho hlasy se přenášejí na kandidáty s následující preferencí. \
 Podrobnosti postupů dle tohoto odstavce stanoví Příloha č. 2. \
 (6) \
-Pokud záleží na pořadí zvolených kandidátů, získávají kandidáti mandáty v pořadí podle klesající podpory. \
+Pokud záleží na pořadí zvolených kandidátů, získávají kandidáti mandáty v pořadí dle klesající podpory. \
 Pokud záleží na pohlaví zvolených kandidátů, při obsazování posledních mandátů v pořadí jsou vyřazeni kandidáti již dostatečně zastoupeného pohlaví. \
 Podrobnosti postupů dle tohoto odstavce stanoví Příloha č. 3. \
 (7) \
@@ -28,5 +28,5 @@ Pro sčítání hlasů se používá počítačový program, který splňuje pra
 Volební komise je povinna na vyžádání poskytnout kterémukoli delegátovi: \
 a) kompletní zdrojové texty všech použitých počítačových programů; \
 b) všechny použité počítačové programy ve spustitelném tvaru; \
-c) popis nastavení všech jejich parametrů a použitou metodiku zpracování; \
+c) popis nastavení všech jejich parametrů a použitou metodiku zpracování a \
 d) po vyhlášení výsledků volby též úplné soubory obsahující údaje ze všech hlasovacích lístků včetně popisu jejich datového formátu.

@@ -1,9 +1,9 @@
 ## § 15 – Zvláštní ustanovení pro sjezd
 (1) \
-V případě konání řádného sjezdu rozesílá PSZ všem členům SZ: \
-a) nejpozději dva měsíce před zahájením sjezdu svolávací dopis; \
-b) nejpozději měsíc před zahájením sjezdu materiály k projednání; \
-c) nejpozději dva týdny před zahájením sjezdu pozvánku. \
+V případě konání řádného sjezdu rozesílá PSZ všem členům SZ nejpozději: \
+a) dva měsíce před zahájením sjezdu svolávací dopis; \
+b) měsíc před zahájením sjezdu materiály k projednání a \
+c) dva týdny před zahájením sjezdu pozvánku. \
 (2) \
 Jednání sjezdu může být svoláno jako videokonferenční pouze tehdy, pokud existují závažné vnější okolnosti, které neumožňují uskutečnit sjezd za osobní přítomnosti delegátů nebo za nichž by toto jednání bylo spojeno s velkými obtížemi. \
 Konání sjezdu videokonferenční formou musí schválit RR ⅗ většinou hlasujících. \

@@ -16,7 +16,7 @@ V případě volby mimo jednání dle § 11 bude tento seznam zpřístupněn ale
 (6) \
 Volební komise během jednání umožní odevzdávat hlasovací lístky alespoň pět minut. \
 Minutu před koncem této lhůty se předseda volební komise účastníků jednání zeptá, zda již všichni odvolili. \
-Pokud kdokoliv, kdo je oprávněný volit, oznámí, že se mu zatím nepodařilo odvolit, volební komise lhůtu i opakovaně prodlouží až do celkové délky alespoň patnácti minut. \
+Pokud kdokoli, kdo je oprávněný volit, oznámí, že se mu zatím nepodařilo odvolit, volební komise lhůtu i opakovaně prodlouží až do celkové délky alespoň patnácti minut. \
 V případě, že je zvýšený počet voleb v jednom hlasování, lhůty se přiměřené prodlouží. \
 V případě volby mimo jednání dle § 11 se lhůta na hlasování řídí § 11/7. \
 (7) \

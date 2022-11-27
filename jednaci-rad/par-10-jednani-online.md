@@ -11,7 +11,7 @@ Při důvodném podezření, že se počet přítomných členů změnil, může
 Totéž platí pro opětovné připojení. \
 (4) \
 Jednající orgán může umožnit hostům vstup do diskuze a stanovit jeho způsob, zpravidla přímou účastí na videokonferenci nebo zasláním e-mailu předsedajícímu. \
-O způsobu, jakým je možné příspěvky posílat, informuje vhodným způsobem předsedající v souladu s pozvánkou. \
+O způsobu, jakým je možné příspěvky posílat, informuje vhodným způsobem předsedající v souladu s pozvánkou dle § 3/7. \
 Příspěvky, které svým rozsahem zjevně nepřispívají k plynulému průběhu rozpravy, může předsedající zkrátit. \
 Příspěvky, které nejsou k probíranému tématu, předsedající vyřadí. \
 (5) \
@@ -22,4 +22,4 @@ U jednání revizních a výkonných orgánů s výjimkou RR musí být této ž
 Pokud této formě účasti brání větší počet žádostí nebo jiný obdobný důvod, zajistí výkonný nebo revizní orgán alespoň streamování, příp. záznam svého jednání. \
 Ustanovení § 3/6 a § 3/7 se použijí obdobně. \
 (7) \
-V případě jednání online je tajné hlasování možné podle § 25.
+V případě jednání online je tajné hlasování možné dle § 25. V takovém případě se § 18, § 19 a § 20 použijí přiměřeně.

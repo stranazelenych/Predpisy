@@ -5,4 +5,4 @@ V případě pochybnosti o správnosti provedeného hlasování je možno ji vyv
 Pečeť se odstraňuje jen v přítomnosti zástupce příslušného revizního orgánu. \
 Po ověření a přepočítání se hlasovací lístky znovu zapečetí. \
 (2) \
-Povinností volební komise sjezdu je uložit všechny údaje uvedené v § 23/8 po skončení voleb v elektronické podobě na datový nosič a tento nosič společně s hlasovacími lístky předat k archivaci podle odst. 1.
+Povinností volební komise sjezdu je uložit všechny údaje uvedené v § 23/8 po skončení voleb v elektronické podobě na datový nosič a tento nosič společně s hlasovacími lístky předat k archivaci dle odst. 1.

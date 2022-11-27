@@ -1,6 +1,6 @@
-# Příloha č. 2 – Volebního řádu
+# Příloha č. 2 – Jednacího a volebního řádu
 (2) \
-Postup zpracování hlasů jedním přenosným hlasem ve volbě podle § 23/5: \
+Postup zpracování hlasů jedním přenosným hlasem ve volbě dle § 23/5: \
 (3) \
 Všeobecná pravidla a definice: \
 a) Výpočty se konají s přesností na alespoň pět desetinných míst. \
@@ -13,8 +13,10 @@ g) V případě rovnosti počtu hlasů v průběhu zpracování je rozhodující
 Pokud je i tento počáteční počet hlasů stejný, je zvolen ten, který byl vylosován pro vyšší umístění na hlasovacím lístku dle § 18/4 či případně vyřazen ten, který byl vylosován pro nižší umístění na hlasovacím lístku dle § 18/4. \
 (4) \
 Zvolen je kandidát s nejvyšším počtem hlasů, pokud překročí kvótu. \
-Váhy hlasovacích lístků, které byly započteny do jeho počtu hlasů, jsou přepočítané podle následujícího vzorce: \
-a) stávající váha hlasovacího lístku násobená [počtem hlasů pro zvoleného kandidáta sníženým o Kvótu] dělená počtem hlasů zvoleného kandidáta. \
-Po přepočtu vah hlasovacích lístků je zvolený kandidát vyřazen z dalšího zpracování. \
+Váhy hlasovacích lístků, které byly započteny do jeho počtu hlasů, jsou přepočítané dle následujícího vzorce: \
+a) stávající váha hlasovacího lístku \
+b) násobená [počtem hlasů pro zvoleného kandidáta sníženým o Kvótu] \
+c) dělená počtem hlasů zvoleného kandidáta. \
+d) Po přepočtu vah hlasovacích lístků je zvolený kandidát vyřazen z dalšího zpracování. \
 (5) \
 Pokud žádný z kandidátů nemá počet hlasů vyšší než je Kvóta, je kandidát s nejnižším počtem hlasů vyřazen.
