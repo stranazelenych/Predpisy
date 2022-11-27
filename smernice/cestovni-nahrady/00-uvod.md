@@ -1,2 +1,2 @@
 # Směrnice o proplácení cestovních náhrad
-č. 3/2010 ze dne 1. 11. 2010
+Směrnice o proplácení cestovních náhrad ve znění schváleném RR dne 27. 11. 2022.

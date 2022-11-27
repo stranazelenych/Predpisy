@@ -1,8 +1,8 @@
 ## § 5 – Výše cestovních náhrad
 (1) \
 Náhrada prokázaných jízdních výdajů dle § 2 odst. 1 písm. a) této směrnice se proplácí: \
-a) v prokázané výši cen dálkové hromadné dopravy (železnice, autobus) a to i v případě použití vlastního motorového vozidla; \
-b) v mimořádném případě je možné při použití vlastního motorového vozidla uhradit jízdní výdaje proplacením maximálně základní sazby ve výši 3,00 Kč za 1 km. \
+a) v prokázané výši cen dálkové hromadné dopravy (železnice, autobus) a to i v případě použití vlastního motorového vozidla nebo \
+b) v mimořádném případě při použití vlastního motorového vozidla maximálně ve výši 3,00 Kč za 1 km. \
 Taková úhrada musí být předem schválena organizační jednotkou (orgánem), která vyplácí příspěvek. \
 (2) \
 Náhrada prokázaných jízdních výdajů dle § 2 odst. 1 písm. a) této směrnice za místní hromadnou dopravu se neproplácí. \

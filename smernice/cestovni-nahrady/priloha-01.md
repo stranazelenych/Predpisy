@@ -1,19 +1,18 @@
-# Příloha č. 1 – Směrnice o proplácení cestovních náhrad č. 3/2010 ze dne 1. 11. 2010
+# Příloha č. 1 – Směrnice o proplácení cestovních náhrad
 - ŽÁDOST O PROPLACENÍ CESTOVNÍCH NÁHRAD
 - Jméno a příjmení:
 - Datum narození:
 - Organizační jednotka (orgán):
 - Člen SZ: ANO / NE
-- Mám schválen snížený roční členský příspěvek: ANO / NE
-- Na základě Směrnice o proplácení cestovních náhrad č. 3/2010 žádám o proplacení cestovních náhrad:
+- Platím snížený roční členský příspěvek: ANO / NE
+- Na základě Směrnice o proplácení cestovních náhrad žádám o proplacení cestovních náhrad:
 - v prokázané výši cen dálkové hromadné dopravy (§ 5 odst. 1 písm. a)
-- ve výši 3 Kč za 1 km při použití vlstního motorového vozidlo (§ 5 odst. 1 písm. b)
+- ve výši 3 Kč za 1 km při použití vlastního motorového vozidlo (§ 5 odst. 1 písm. b)
 - - tento mimořádný případ mám schválen příslušnou organizační jednotkou/orgánem
 - v prokázané výši výdajů za ubytování, maximálně však 250 Kč / den, noc (§ 5 odst. 2)
 - za zahraniční cestu (§ 5 odst. 3)
 - Prohlašuji, že jsem dle § 8 Hospodářského řádu SZ přednostně využil prostředků hromadné dopravy (vlakové a autobusové spoje).
 - V dne podpis žadatele
 - Cestovní náhrada proplacena ve výši Kč:
-- Proplatil:
-- Dne:
+- Proplatil: Dne:
 - Případné originální cestovní doklady, které prokazují výši výdajů, jsou přiloženy k žádosti.
