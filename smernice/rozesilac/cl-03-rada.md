@@ -1,8 +1,8 @@
 ## Článek 3 – Rada a její činnost
 (1) \
 Nejméně tříčlenná rada je správcem činností rozesílače. \
-Složení rady schvaluje na návrh Předsednictva SZ Republiková rada SZ. \
-Republiková rada SZ může rušit členství v radě i bez návrhu PSZ. \
+Složení rady schvaluje PSZ na návrh RR. \
+RR může rušit členství v radě i bez návrhu PSZ. \
 Na funkční období rady se nevztahuje čl. 28 odst. 1 Stanov SZ. \
 (2) \
 Rada dodržuje a dbá na dodržování ustanovení směrnice. \

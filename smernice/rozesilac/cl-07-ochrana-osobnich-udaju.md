@@ -8,8 +8,8 @@ Pro účel rozesílače jsou osobními údaji účastníka jeho jméno, příjme
 (3) \
 Zpracovatel shromažďuje osobní údaje ve formě seznamu účastníků. \
 (4) \
-Zpracovatel zasílá účastníkům rozesílačem jednou za šestměsíců jmenný seznam účastníků, obsahující též ZO. \
-E-mailovéadresy účastníků se v tomto rozesílaném seznamu neuvádějí. \
+Zpracovatel zasílá účastníkům rozesílačem jednou za šest měsíců jmenný seznam účastníků, obsahující též ZO. \
+E-mailové adresy účastníků se v tomto rozesílaném seznamu neuvádějí. \
 (5) \
 Se seznamem účastníků zasílá zpracovatel vždy též směrnici v aktuálním znění. \
 (6) \
