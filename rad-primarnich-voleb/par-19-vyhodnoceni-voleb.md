@@ -10,5 +10,5 @@ a) datum voleb; \
 b) jmenný seznam všech kandidátů a kandidátek nominovaných SZ; \
 c) schválený rozpočet předvolební kampaně, konečné vyúčtování (za celý subjekt) a s výjimkou voleb do krajských a obecních zastupitelstev vyjádření FKK; \
 d) výsledky voleb (počet získaných mandátů/náhradníků, zastoupení v koalici/opozici); \
-e) stručný popis předvolební strategie včetně důvodů, proč byla strategie zvolena, následné povolební vyhodnocení strategie a v čem se osvědčila/neosvědčila, případně doporučení pro příští cyklus voleb; \
+e) stručný popis předvolební strategie včetně důvodů, proč byla strategie zvolena, následné povolební vyhodnocení strategie a v čem se osvědčila/neosvědčila, případně doporučení pro příští cyklus voleb a \
 f) v případě volební spolupráce název dalších politických subjektů a důvod spolupráce.

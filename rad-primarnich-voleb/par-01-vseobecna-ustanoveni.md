@@ -5,8 +5,8 @@ Primární volby do zastupitelstev krajů a obcí končí závěrečným krajsk�
 Ostatní primární volby končí závěrečným republikovým kolem a jejich vyhlašovatelem je PSZ (dále jen "tříkolové volby"). \
 (3) \
 Volební zmocněnec a jeho náhradník (dále jen "zmocněnec") jsou voleni v závěrečném kole primárních voleb. \
-To neplatí pro primární volby do Poslanecké sněmovny, kdy tato volba proběhne již v krajském kole, a pro volby zastupitelstev obcí, kdy proběhne dle § 13 odst. 8. Zmocněnce jmenuje statutární zástupce strany nebo jím pověřená osoba, kteří zmocněnce mohou jmenovat nebo odvolat dle vlastního uvážení pouze: \
-a) pokud volba zmocněnce neproběhla ani měsíc před posledním dnem, kdy jej lze jmenovat; \
+To neplatí pro primární volby do Poslanecké sněmovny, kdy tato volba proběhne již v krajském kole, a pro volby zastupitelstev obcí, kdy proběhne dle § 13 odst. 8. Zmocněnce jmenuje statutární zástupce strany nebo jím pověřená osoba, kteří zmocněnce mohou jmenovat nebo odvolat dle vlastního uvážení avšak zpravidla s přihlédnutím k případnému doporučení příslušného výkonného orgánu pouze: \
+a) pokud volba zmocněnce neproběhla ani měsíc před posledním dnem, kdy jej lze jmenovat nebo \
 b) ve výjimečných případech a pouze s odůvodněným souhlasem PSZ. \
 (4) \
 V případě uzavření smlouvy nebo dohody o koalici nebo o jiné formě volební spolupráce s jinými subjekty (dále jen "volební spolupráce") se tento řád použije přiměřeně na místa obsazovaná SZ, na volební štáb, na vyhodnocení voleb i na jmenování volebního zmocněnce, pokud jej nejmenuje jiná strana. \
