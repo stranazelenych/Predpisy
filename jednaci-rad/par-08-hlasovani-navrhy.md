@@ -10,7 +10,7 @@ Hlasování je veřejné a: \
 a) většinové vždy o jednom návrhu, protinávrhu nebo pozměňovacím návrhu dle § 8a; \
 b) alternativní pouze v případě, že se hlasuje alespoň o návrhu a dvou protinávrzích dle § 8b nebo \
 c) kvadratické vždy o více vzájemně nezávislých návrzích najednou dle § 8c. \
-Pokud orgán neurčí jinak, hlasuje se většinově. \
+Nevyplývá-li z vnitřních předpisů SZ něco jiného nebo pokud během rozpravy k danému bodu nebo během procedurální rozpravy orgán nerozhodne jinak, hlasuje se většinově. \
 Při volbě aklamací a ohledně procedurálních návrhů lze hlasovat pouze většinově. \
 (4) \
 Tajné hlasování je možné jen tehdy, rozhodne-li o tom jednající orgán ⅔ většinou na návrh kteréhokoli účastníka jednání. \

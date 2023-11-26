@@ -23,7 +23,7 @@ Zápis z neveřejné části jednání dle § 5/7/c-d obsahuje vždy záznam roz
 (6) \
 V průběhu jednání nebo bezprostředně po něm si účastník může vyžádat, aby se v zápisu uvedla jím poskytnutá stručná formulace jím vyřčeného stanoviska, anebo aby se tam jeho stanovisko neuvedlo, ledaže se jedná o neveřejnou část jednání dle odst. 5. \
 (7) \
-Přijatá usnesení jsou označena počtem hlasů "pro", "proti", "zdržuji se", pokud není uvedeno jinak dle § 8b/9 nebo§ 8c/12. \
+Přijatá usnesení jsou označena počtem hlasů "pro", "proti", "zdržuji se", pokud není uvedeno jinak dle § 8b/9 nebo § 8c/12. \
 Jmenovitě se uvádějí jen ti hlasující, kteří o to výslovně požádají, nebo všichni hlasující, pokud je důsledkem usnesení výkonných orgánů na místní, městské a krajské úrovni nakládání s majetkem ve vyšším plnění než 5 000 Kč (pro rámcové volební položkové rozpočty 100 000 Kč) a pro usnesení výkonných orgánů na republikové úrovni 20 000 Kč (pro rámcové volební položkové rozpočty 200 000 Kč). \
 (8) \
 Schválená usnesení poskytuje návrhová komise zapisovateli nejpozději bezprostředně po skončení jednání. \

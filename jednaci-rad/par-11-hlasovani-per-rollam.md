@@ -48,7 +48,7 @@ b) chat, ke kterému mají všichni obeslaní přístup. \
 (10) \
 V případě nečinnosti vyhlašovatele delší než 24 hodin lze pro zahájení hlasování nebo diskuze dle odst. 3 použít § 2/1. \
 (11) \
-Po zahájení hlasování per rollam nelze podanému návrhu uplatnit pozměňovací návrhy či protinávrhy ani navrhovat další kandidáty. \
+Po zahájení hlasování per rollam nelze proti podanému návrhu uplatnit pozměňovací návrhy či protinávrhy ani navrhovat další kandidáty. \
 Pokud již hlasovali všichni členové orgánu, lze hlasování ukončit. \
 Pokud již výsledek hlasování per rollam zatím neodevzdanými hlasy nemůže být změněn, může jeho vyhlašovatel oznámit jeho výsledek, ale nemůže jej ukončit. \
 Výsledek hlasování vstoupí v platnost ukončením hlasování nebo vypršením lhůty pro hlasování, pokud při vyhlášení hlasování nebylo stanoveno jinak. \

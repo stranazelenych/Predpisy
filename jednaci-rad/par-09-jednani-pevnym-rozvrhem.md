@@ -12,7 +12,7 @@ Zejména může zkrátit lhůty pro úvodní a závěrečné slovo, stanovit dé
 Nestanovuje-li schválený rozvrh jinak, úvodní slovo předkladatelů návrhů a protinávrhů podpořených dle odst. 17 může trvat nejvýše celkem osm minut. \
 V případě, že předkladatelé časovou dotaci pro úvodní slovo nevyčerpají, navýší se jim úměrně doba pro případné závěrečné slovo. \
 (5) \
-Řečníky do rozpravy průběžně vybírá pracovní předsednictvo náhodně losem vždy sudou n-tici řečníků nebo, pokud se blíží konec doby projednávání daného bodu, dvojici tak, aby bylo dosaženo zipového a rovného zastoupení mužů a žen, je-li to s ohledem na odevzdané přihlášky možné. \
+Řečníky do rozpravy průběžně vybírá pracovní předsednictvo tak, že náhodně vylosuje vždy sudou n-tici řečníků nebo, pokud se blíží konec doby projednávání daného bodu, dvojici tak, aby bylo dosaženo zipového a rovného zastoupení mužů a žen, je-li to s ohledem na odevzdané přihlášky možné. \
 Jména vylosovaných řečníků pracovní předsednictvo průběžně oznamuje a zobrazuje v online dokumentu přístupném účastníkům jednání a promítaném v sále, pokud se jedná o fyzické jednání. \
 Los nové n-tice pracovní předsednictvo provádí průběžně s ohledem na plynulost jednání během pronášení příspěvků. \
 (6) \
@@ -53,15 +53,27 @@ Pro volbu předsedy a členů ÚRK a ombudsmana a členů místních, městskýc
 (15) \
 Zahájí-li volební komise sčítání výsledků volby, může pracovní předsednictvo příslušný bod či podbod přerušit a postupovat dle odst. 13. Projednávání přerušeného bodu či podbodu předsednictvo obnoví poté, co volební komise výsledky volby sečte. \
 (16) \
-Vyjma procedurálních návrhů a voleb dle odst. 14 se v závislosti na schváleném rozvrhu o všech nebo některých návrzích usnesení hlasuje v rámci bodu programu označeném jako "hlasovací blok", který je samostatným a obvykle závěrečným bodem programu nebo jednacího dne a probíhá bez rozpravy.. \
+Vyjma procedurálních návrhů a voleb dle odst. 14 se v závislosti na schváleném rozvrhu o všech nebo některých návrzích usnesení hlasuje v rámci bodu programu označeném jako "hlasovací blok", který je samostatným a obvykle závěrečným a pevným bodem programu nebo jednacího dne a probíhá bez rozpravy. \
+Pokud bylo projednávání bodu dle odst. 18 skončeno předčasně, je možný postup dle odst. 13 písm. b). \
 (17) \
-S výjimkou procedurálních návrhů, voleb a návrhů usnesení o schválení zpráv dle § 8/16 a pokud se orgán neusnese ⅗ většinou jinak, lze hlasovat pouze o návrzích usnesení, které byly podpořeny: \
-a) RR, PSZ, ÚRK, FKK a alespoň jednou KO nebo ZO; \
-b) více než týden před začátkem jednání nebo před začátkem jednání v případě, že jde o protinávrh podaný do tří dnů od rozeslání návrhu, který byl podán méně než deset dní před začátkem jednání:
-1. alespoň 3 členy jednajícího orgánu nebo zvolenými a nahlášenými delegáty a zároveň 2 % z nich nebo
-2. alespoň 10 členy dané organizační jednotky a zároveň 2 % jejích členů nebo \
-c) méně než týden před začátkem jednání:
-1. alespoň 6 členy jednajícího orgánu nebo zvolenými a nahlášenými delegáty a zároveň 4 % z nich nebo
-2. alespoň 20 členy dané organizační jednotky a zároveň 4 % jejích členů. \
-Svolavatel jednání zajistí, aby všechny takto podané návrhy byly umístěny na internetové platformě přístupné všem členům dané organizační jednotky. \
+S výjimkou procedurálních návrhů, voleb a návrhů usnesení o schválení zpráv dle § 8/17 a pokud se orgán neusnese ⅗ většinou jinak, lze hlasovat pouze o návrzích, které byly podpořeny: \
+a) RR, PSZ, ÚRK, FKK, ombudsmanem, spolkem Mladí zelení a alespoň jednou KO nebo ZO; \
+b) více než dva týdny před začátkem jednání nebo před začátkem jednání v případě, že jde o protinávrh podaný do tří dnů od rozeslání návrhu, který byl podán méně než 17 dní před začátkem jednání:
+1. alespoň 3 členy jednajícího orgánu nebo zvolenými a nahlášenými delegáty nebo
+2. alespoň 10 členy dané organizační jednotky nebo \
+c) méně než dva týdny před začátkem jednání:
+1. alespoň 10 členy jednajícího orgánu nebo zvolenými a nahlášenými delegáty,
+2. alespoň 20 členy dané organizační jednotky nebo
+3. v případě protinávrhů a pozměňovacích návrhů zástupcem navrhovatele, kterým je v případě orgánů buď jejich člen jimi určený, nebo, pokud takový člen určený nebyl, členové daného orgánu, kteří jsou přítomni na jednání a kteří rozhodují většinově. \
+(18) \
+Před hlasovací blok dle odst. 16 se zařadí "rezervní" bod, v němž proběhne rozprava k návrhům, které dosud nebyly projednány zejména z toho důvodu, že byly: \
+a) předneseny koncem rozpravy k jinému bodu a nemohla k nim tedy proběhnout rozprava nebo \
+b) podány méně než dva týdny před začátkem jednání a pod jiné body programu je nebylo možné zařadit. \
+Pracovní předsednictvo se nejprve otáže účastníků jednání, zda chtějí podat protinávrh nebo pozměňovací návrh, a losuje dle odst. 5 nejprve z nich; v dalších vystoupeních již protinávrhy a pozměňovací návrhy podávat nelze. \
+(19) \
+Pokud v okamžiku svého přednesení v rozpravě návrh ještě není podpořen dle odst. 17, podporu je třeba doložit nejpozději před začátkem rezervního bodu, na jehož začátku pracovní předsednictvo vyhlásí, které návrhy této podpory dosáhly. \
+(20) \
+Návrh podaný méně než dva týdny před začátkem jednání je hlasovatelný pouze, pokud je přednesen v rozpravě. \
+(21) \
+Svolavatel jednání zajistí, aby všechny návrhy podané dle odst. 17 byly umístěny na internetové platformě přístupné všem členům dané organizační jednotky. \
 Podpora účastníků jednání a členů organizační jednotky se doloží obdobně dle § 18/7.

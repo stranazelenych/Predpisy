@@ -4,7 +4,7 @@ Při alternativním hlasování se hlasuje, jako by šlo o volbu dle § 24, kdy 
 (2) \
 Pro hlasování lze využít i například internetový formulář atp., pokud je zajištěna veřejnost hlasu. \
 (3) \
-Sečtení hlasů zajistí mandátová komise, která uchová alespoň týden po hlasování za účelem kontroly a statistického zpracování informaci o tom, kdo jak hlasoval, kterou hlasujícím na žádost zpřístupní. \
+Sečtení hlasů zajistí mandátová komise, která uchová alespoň týden po rozeslání zápisu za účelem kontroly a statistického zpracování informaci o tom, kdo jak hlasoval, kterou hlasujícím na žádost zpřístupní. \
 (4) \
 Hlasem se rozumí hlasovací lístek, na kterém je zaznamenáno pořadí návrhů dle preference hlasujícího spolu se jménem hlasujícího; § 19 se použije obdobně. \
 (5) \
@@ -16,4 +16,6 @@ Při online hlasování se buď použije internetový formulář, který zajist�
 (8) \
 Přijat je návrh, který dostane nejvíce hlasů a zároveň jej podpoří více jak polovina hlasujících. \
 (9) \
-Do zápisu se uvede počet hlasů pro přijatý návrh, počet hlasů pro druhý nejpodporovanější návrh v okamžiku přijetí návrhu a dále počet prvních preferencí pro jednotlivé návrhy.
+Do zápisu se uvedou všechny návrhy, o kterých se hlasovalo, a: \
+a) počet hlasů pro přijatý návrh a počet prvních preferencí pro jednotlivé návrhy nebo \
+b) všechny hlasovací lístky.

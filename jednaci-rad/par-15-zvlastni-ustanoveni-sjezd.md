@@ -10,7 +10,7 @@ Konání sjezdu videokonferenční formou musí schválit RR ⅗ většinou hlas
 (3) \
 Program jednání prvního sjezdu v daném kalendářním roce vždy obsahuje zprávu o hospodaření, zprávu o činnosti PSZ a zprávu o činnosti ÚRK. \
 (4) \
-Zápis podepisuje zástupce pracovního předsednictva, spolupředsedové SZ a ověřovatel. \
-Zápis v elektronické podobě rozešle nebo nechá rozeslat jeden ze spolupředsedů SZ do jednoho měsíce od skončení sjezdu. \
+Zápis podepisuje zástupce pracovního předsednictva, spolupředseda SZ a ověřovatel. \
+Zápis v elektronické podobě rozešle nebo nechá rozeslat spolupředseda SZ do jednoho měsíce od skončení sjezdu. \
 (5) \
 Kromě zápisu je z průběhu jednání sjezdu pořizován zvukový záznam, který se archivuje v HK po dobu 10 let.
