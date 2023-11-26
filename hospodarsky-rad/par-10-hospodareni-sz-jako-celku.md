@@ -30,7 +30,7 @@ Nedílnou součástí návrhu rozpočtového opatření je důvodová zpráva. \
 O mzdách, odměnách a náhradách osob, které vykonávají pro SZ činnost, se rozhoduje podle obecně platných právních předpisů a podle pravidel určených tímto řádem. \
 Platy zaměstnanců a odměny za činnost podle smlouvy stanovuje PSZ, přičemž se řídí schváleným ročním běžným rozpočtem SZ. \
 Odměny za činnost předsedy/předsedkyně, místopředsedy/místopředsedkyně a členů a členek PSZ stanovuje RR v rámci schválení ročního běžného rozpočtu SZ. \
-Tam kde tento řád umožňuje rozhodovat o odměnách za činnost předsedy / předsedkyně / spolupředsedy / spolupředsedkyně na krajské úrovni, stanovuje odměny za činnost příslušná krajská organizace, přičemž se řídí schváleným rozpočtem KO \
+Tam kde tento řád umožňuje rozhodovat o odměnách za činnost předsedy/předsedkyně/spolupředsedy/spolupředsedkyně na krajské úrovni, stanovuje odměny za činnost příslušná krajská organizace, přičemž se řídí schváleným rozpočtem KO \
 (10) \
 HK je povinna v nejbližším možném termínu, nejpozději však do 30 dnů po obdržení písemné žádosti zaslat informace o hospodaření Strany zelených kterékoliv krajské organizaci SZ, Podobně je pokladník krajské organizace povinen do 30 dnů zaslat kterékoliv příslušné ZO a MO informace o hospodaření KO. \
 Žádost zasílá předseda nebo jiný pověřený člen KO, MO a ZO. \

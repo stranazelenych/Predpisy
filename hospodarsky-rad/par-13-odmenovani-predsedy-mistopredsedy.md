@@ -1,6 +1,6 @@
-## § 13 – Odměňování předsedy / předsedkyně / místopředsedy / místopředsedkyně
+## § 13 – Odměňování předsedy/předsedkyně/místopředsedy/místopředsedkyně
 (1) \
-Za svou funkci může být odměňován přeseda / předsedkyně nebo místopředseda / místopředsedkyně strany, který/která je pro tuto funkci dlouhodobě uvolněn/a (dále jen "uvolněná placená osoba"). \
+Za svou funkci může být odměňován přeseda/předsedkyně nebo místopředseda/místopředsedkyně strany, který/která je pro tuto funkci dlouhodobě uvolněn/a (dále jen "uvolněná placená osoba"). \
 Právo stát se placenou osobou má předseda/předsedkyně automaticky ze své funkce. \
 O uvolnění místopředsedy či místopředsedkyně může rozhodnout PSZ v případě, že předseda či předsedkyně nemá o odměnu zájem nebo nesplňuje podmínky pro uvolnění pro tuto funkci. \
 (2) \

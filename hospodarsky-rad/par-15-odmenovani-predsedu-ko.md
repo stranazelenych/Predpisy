@@ -1,4 +1,4 @@
-## § 15 – Odměňování předsedů / předsedkyň, případně spolupředsedů / spolupředsedkyň krajských organizací
+## § 15 – Odměňování předsedů/předsedkyň, případně spolupředsedů/spolupředsedkyň krajských organizací
 (1) \
 Maximální výše odměny pro předsedu/předsedkyni/spolupředsedu/spolupředsedkyni (dále jen "osoba placená krajem") je rovna výši odměny neuvolněného starosty obce s počtem obyvatel shodným s počtem členů příslušné krajské organizace Strany zelených. \
 (2) \

@@ -1,4 +1,4 @@
-## § 4 – Členské příspěvky
+## § 4 – Členské a příznivecké příspěvky
 (1) \
 Základní roční členský příspěvek činí 600 Kč. Členové SZ a uchazeči o členství v SZ, jimž jejich finanční situace nedovoluje platit základní příspěvek, se stanovuje minimální roční členský příspěvek ve výši 350 Kč. Uchazeč o členství v SZ, který podal přihlášku mezi 1. 9. a 30. 11. daného roku, může namísto základního nebo minimálního příspěvku zaplatit čtvrtletní členský příspěvek ve výši 250 Kč. Uchazeč o členství v SZ, který podal přihlášku v prosinci daného roku, zaplatí roční příspěvek za následující rok. \
 Členové SZ či uchazeči o členství mohou SZ dobrovolně poskytnout i vyšší členské příspěvky, maximálně však do výše 49 999 Kč. Doporučená výše členského příspěvku činí 1 500 Kč. \
@@ -12,9 +12,9 @@ Z platby musí být vždy možné jednoznačně určit totožnost plátce i čle
 Členské příspěvky se platí nejpozději do 31. 3. daného roku. \
 Pokud hlavní kancelář nemá u člena k 30. 4. daného roku evidovanou platbu členského příspěvku, požádá bezprostředně e-mailem dotčeného člena o nápravu do 31. 5. daného roku a vyrozumí o tom i předsedu příslušné ZO, pokud se nejedná o nezařazeného člena. \
 Na platbu připsanou po 31. 5. se pohlíží jako na včasnou: \
-a) pokud je připsána v nejbližším následujícím pracovním dnu v případě, že 31. 5. připadne na sobotu nebo neděli; \
+a) pokud je připsána v nejbližším následujícím pracovním dnu v případě, že 31. 5. připadne na sobotu nebo neděli nebo \
 b) pokud plátce prokáže, že platbu provedl nejpozději 31. 5. nebo v nejbližší následující pracovní den, pokud 31. 5. připadne na sobotu nebo neděli. \
-Pokud včasná platba nedosahuje výše alespoň minimálního ročního příspěvku, HK požádá bezprostředně e-mailem dotčeného člena o nápravu ve lhůta dvou týdnů od odeslání této žádosti nebo do 31. 5. podle toho, které datum nastane později. \
+Pokud včasná platba nedosahuje výše alespoň minimálního ročního příspěvku, HK požádá bezprostředně e-mailem dotčeného člena o nápravu ve lhůtě dvou týdnů od odeslání této žádosti nebo do 31. 5. podle toho, které datum nastane později. \
 Nedojde-li k nápravě, HK konstatuje ukončení členství, vyškrtne člena z evidence a vyrozumí o tom dotčeného člena a předsedu příslušné ZO, pokud se nejedná o nezařazeného člena. \
 (4) \
 Uchazeči o členství platí členské příspěvky nejpozději do 1 měsíce od podání přihlášky, a to i v případě, že byla podána námitka. \
@@ -33,4 +33,7 @@ Uchazeči o členství se členský příspěvek vrátí, pokud svoji přihláš
 Členský příspěvek se nevrací v případě zrušení členství dle čl. 4 odst. 8 Stanov SZ. \
 (7) \
 Členovi/člence SZ, který je pro funkci v samosprávě dlouhodobě uvolněn, nebo v souvislosti s členstvím ve straně je členem orgánu obchodní korporace obce nebo kraje a za toto působení pobírá odměnu vyšší než je průměrná hrubá měsíční mzda v ČR, se výše členského příspěvku zvyšuje na dvojnásobek. \
-Pravidlo je aplikováno, pokud je člen/ka v takové funkci v okamžiku placení členského příspěvku, nebo v ní byla po více než 6 měsíců v uplynulém kalendářním roce.
+Pravidlo je aplikováno, pokud je člen/ka v takové funkci v okamžiku placení členského příspěvku, nebo v ní byla po více než 6 měsíců v uplynulém kalendářním roce. \
+(8) \
+Registrovaní příznivci SZ platí své příspěvky ve stejné výši obdobným způsobem jako členové SZ na účet určený stranou k tomuto účelu. \
+Jejich příspěvky jsou 100% příjmem SZ.

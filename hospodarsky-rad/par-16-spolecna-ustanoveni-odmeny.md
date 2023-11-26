@@ -6,7 +6,7 @@ Vždy když se v textu hovoří o odměně, myslí se jí měsíční odměna. \
 (3) \
 Placená osoba může pobírat odměnu jen po dobu trvání svého mandátu. \
 (4) \
-V případě vzniku / zániku mandátu vzniká nárok na poměrnou část odměny za daný kalendářní měsíc. \
+V případě vzniku/zániku mandátu vzniká nárok na poměrnou část odměny za daný kalendářní měsíc. \
 (5) \
 Odměny není možné kumulovat ani vyplácet zálohově. \
 (6) \
