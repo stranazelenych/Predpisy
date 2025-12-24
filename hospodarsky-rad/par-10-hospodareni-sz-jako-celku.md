@@ -4,7 +4,7 @@ SZ hospodaří s finančními prostředky na základě ročního běžného rozp
 (2) \
 Žádná finanční operace nesmí být v rozporu se zákonem a s ustanovením stanov a tohoto řádu. \
 (3) \
-Za hospodaření SZ odpovídá předseda SZ a sjezdem nebo předsednictvem SZ pověřený člen PSZ. \
+Za hospodaření SZ odpovídá spolupředseda SZ a sjezdem nebo předsednictvem SZ pověřený člen PSZ. \
 Roční běžný rozpočet spravuje správce rozpočtu, který nese odpovědnost za jeho plnění. \
 Správce rozpočtu kontroluje dodržování pravidel čerpání rozpočtu a schvaluje platby. \
 Plátce rozpočtu provádí platby na základě pokynů správce rozpočtu. \
@@ -20,7 +20,7 @@ Běžná vydání do 100 000 Kč schvaluje správce rozpočtu, který je povinen
 (6) \
 Veškeré výdaje a závazky nad 100 000 Kč schvaluje PSZ předem a poté správce rozpočtu vydá pokyn plátci rozpočtu k proplacení. \
 (7) \
-PSZ může usnesením během účetního roku přesouvat mezi jednotlivými kapitolami ročního běžného rozpočtu částky až do výše 15 % rozpočtu prostřednictvím rozpočtových opatření, jsou však povinni zachovávat celkovou výši rozpočtu. \
+PSZ může usnesením během účetního roku přesouvat mezi jednotlivými kapitolami ročního běžného rozpočtu částky až do výše 25 % rozpočtu prostřednictvím rozpočtových opatření, jsou však povinni zachovávat celkovou výši rozpočtu. \
 Rozpočtová opatření musí být provedena bezprostředně, nejpozději však do 30 dní od vzniku takové potřeby přesunu finančních prostředků. \
 Nedílnou součástí rozpočtového opatření je důvodová zpráva. \
 (8) \
@@ -29,7 +29,7 @@ Nedílnou součástí návrhu rozpočtového opatření je důvodová zpráva. \
 (9) \
 O mzdách, odměnách a náhradách osob, které vykonávají pro SZ činnost, se rozhoduje podle obecně platných právních předpisů a podle pravidel určených tímto řádem. \
 Platy zaměstnanců a odměny za činnost podle smlouvy stanovuje PSZ, přičemž se řídí schváleným ročním běžným rozpočtem SZ. \
-Odměny za činnost předsedy/předsedkyně, místopředsedy/místopředsedkyně a členů a členek PSZ stanovuje RR v rámci schválení ročního běžného rozpočtu SZ. \
+Odměny za činnost spolupředsedy/spolupředsedkyně, místopředsedy/místopředsedkyně a členů a členek PSZ stanovuje RR v rámci schválení ročního běžného rozpočtu SZ. \
 Tam kde tento řád umožňuje rozhodovat o odměnách za činnost předsedy/předsedkyně/spolupředsedy/spolupředsedkyně na krajské úrovni, stanovuje odměny za činnost příslušná krajská organizace, přičemž se řídí schváleným rozpočtem KO \
 (10) \
 HK je povinna v nejbližším možném termínu, nejpozději však do 30 dnů po obdržení písemné žádosti zaslat informace o hospodaření Strany zelených kterékoliv krajské organizaci SZ, Podobně je pokladník krajské organizace povinen do 30 dnů zaslat kterékoliv příslušné ZO a MO informace o hospodaření KO. \
@@ -45,8 +45,6 @@ Dojde-li u osoby, která o výsledku výběrového řízení rozhoduje či říz
 d) Zadání výběrového řízení musí být zveřejněno nejpozději 10 dnů před koncem lhůty pro podání přihlášek. \
 V odůvodněných případech může být tato lhůta zkrácena, o čemž musí být bezprostředně informován příslušný revizní orgán. \
 O výsledku výběrového řízení je zadavatel povinen veřejně informovat do 7 dnů od podepsání smlouvy nebo nejpozději do 30 dnů od rozhodnutí. \
-e) Zadání a výsledek výběrového řízení musí být zveřejněn na webu a příp. intranetu SZ, pokud je zřízen. \
-f) Předseda FKK může rozhodnutí pozastavit a FKK potom musí rozhodnutí do 10 dnů přezkoumat. \
-g) Proti výsledkům výběrového řízení je možno podat protest k ÚRK, tento krok však nemá odkladný účinek. \
+e) Proti výsledkům výběrového řízení je možno podat protest k ÚRK, tento krok však nemá odkladný účinek. \
 (13) \
 V hotovosti lze platit pouze výdaje do maximální výše 5 000 Kč.

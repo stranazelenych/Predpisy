@@ -8,7 +8,7 @@ Finanční dary se přijímají výhradně bezhotovostně na transparentní úč
 V platebním příkazu pro provedení platební transakce ve prospěch nebo k tíži účtu určeného pro přijímání darů musí být vždy uveden účel platební transakce. \
 (2) \
 Všechny dary vyšší než 1 000 Kč jsou přijaty uzavřením písemné darovací smlouvy. \
-Dar přesahující 50 000 Kč je přijat až okamžikem schválení PSZ. \
+Dar přesahující 10 000 Kč je přijat až okamžikem schválení PSZ. \
 Pokud PSZ přijetí daru neschválí nebo nebyla-li uzavřena písemná darovací smlouva u daru vyššího než 1 000 Kč, musí být finanční prostředky, příp. jiné hodnoty vráceny. \
 Každý dar musí být identifikován dle požadavků zákona. \
 (3) \
